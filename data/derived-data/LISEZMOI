@@ -1,0 +1,68 @@
+Le logiciel Marxan a été appliqué sur chaque carte de richesse d'enjeux pour les trois types du rapport de Maniel et al., 2025 : 
+	- Habitats ;
+	- Espèces mobiles ; 
+	- Espèces sessiles. 
+	
+Les sorties sont organisées en dossiers selon l'arborescence suivante : 
+	Façade (ATL : Atlantique ; MED : Méditerranée)
+	|_ ATL
+	|_ MED
+		Sortie Marxan fonction des paramètres* (voir explication plus bas)
+		|_ zone-xxx_cost-xxx_targ-xxx_reps-xxx_proj-xxx
+			Co-occurrences des mailles à fort enjeu (définition dans le rapport)
+			|_ cooccurrence
+				|_ Carte des co-occurrence de maille à fort enjeu (.png)
+				|_ Raster des co-occurrence de maille à fort enjeu (.tif)
+			Sortie Marxan fonction du type d'enjeux
+			|_ habitats
+			|_ mobiles
+			|_ sessiles
+				|_ figures (png)
+					|_ carte de la richesse d'enjeux
+					|_ carte de la Contribution à la Biodiversité Globale (CBG)
+					|_ carte de la richesse et de la CBG
+				|_ input (données nécessaire au fonctionnement de Marxan)
+				|_ output (données produites par Marxan)
+				|_ output_derived (données produites par Marxan et modifiées pour nos analyses)
+				Autres fichiers nécessaires au fonctionnement de Marxan
+				|_ input.dat
+				|_ log
+				|_ MarOptTotalAreas.csv
+				|_ Marxan_x64 (logiciel Marxan)
+				
+-------------------------------------------------------------------------------------------------
+				
+* Explication des noms des dossiers de sorties Marxan : 
+
+Les différents paramètres dans les noms de dossier font référence aux paramètres de Marxan en anglais. 
+
+Structure du nom de dossier : zone-xxx_cost-xxx_targ-xxx_reps-xxx_proj-xxx
+
+Détails : 
+
+zone : Zone (ou emprise) d'application du logiciel Marxan
+	xxx : {
+		amp = Aires marines protégées définies dans André et al, 2024
+		zee = Zone économique exclusive française métropolitaine d'Atlantique ou de Méditerranée
+	} 
+	
+cost : Coût associés aux mailles utilisées
+	xxx {
+		na = Toutes les mailles ont le même coût
+	} 
+	
+targ : (target) Proportion de la distribution protégée ciblée pour chaque enjeu
+	xxx {
+		var[p] (où [p] est un chiffre décimal entre 0 et 1) = variable (c'est-à-dire que la distribution ciblée, en nombre de mailles, est différente pour chaque enjeu) et définie à partir de la valeur [p]. Pour une valeur de [p], le nombre de maille devant être conservé pour un enjeu donné est m * [p], où m est le nombre de mailles dans lesquelles l'enjeu est retrouvé pour la zone considérée.
+	}
+	
+reps : (repetitions) Nombre de répétition du logiciel Marxan. 
+	xxx {
+		Un entier positif = La valeur maximale de la CBG est le nombre de répétitions du logiciel Marxan. En effet une maille ne pourra être sélectionnée qu'au plus n fois si n est est le nombre d'itérations du logiciel Marxan. 
+	}
+	
+proj : (projection) Projection ou système de coordonées 
+	xxx {
+		wgs84 = (EPSG:4326) World Geodetic System 1984
+		lam93 = (EPSG:2154) Projection conique conforme de Lambert (projection adaptée à la France hexagonale)
+	}
