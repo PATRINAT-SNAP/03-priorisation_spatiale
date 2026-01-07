@@ -139,27 +139,27 @@ marxan_file_names <- sapply(
     )
   })
 
-# Préparation du fichier de sortie
+# Préparation du dosier de sortie
 fichiers_sorties <- Sapply(
   names(marxan_file_names),
   \(ntax) {
     # ntax <- "sessiles"
     f <- marxan_file_names[[ntax]]
     
-    # Création du fichier correspondant à la façade
+    # Création du dossier correspondant à la façade
     path_fac <- here("data", "derived-data", "marxan", FAC)
     makeMyDir(path_fac)
     
-    # Création du fichier correspondant aux paramètres
+    # Création du dossier correspondant aux paramètres
     p <- paste((f |> str_split("_") |> unlist())[-c(1:2)], collapse = "_")
     path_par <- here(path_fac, p)
     makeMyDir(path_par)
     
-    # Création du fichier correspondant au run Marxan
+    # Création du dossier correspondant au run Marxan
     path <- here(path_par, ntax)
     makeMyDir(path, del = T)
     
-    # Création des fichiers données et sorties pour le run
+    # Création des dossier données et sorties pour le run
     path_inout <- list(
       input  = here(path, "input"),
       output = here(path, "output")
@@ -178,7 +178,8 @@ fichiers_sorties <- Sapply(
     file.copy(
       from = list.files(
         here("analyses", "Marxan"),
-        pattern = "Marxan_x64$", # Marxan_x64$
+        # pattern = "Marxan_x64$", # Sous Linux
+        pattern = "Marxan_x64.exe", # Sous Windows
         full.names = T
       ),
       to   = path
@@ -257,14 +258,14 @@ Mapply(
     
     # 4. Éxecution de Marxan ----
     
-    # Mise en éxecutable
-    cmd <- paste("chmod u+x", here(path, "Marxan_x64"))
-    system(cmd)
+    # Sous Linux : Mise en éxecutable
+    # cmd <- paste("chmod u+x", here(path, "Marxan_x64"))
+    # system(cmd)
     
     # exécution marxan
     setwd(path)
-    system(command = here(path, "Marxan_x64"))
-    # ou Marxan_x64.exe sous Windows
+    # system(command = here(path, "Marxan_x64")) # Sous Linux
+    system(command = here(path, "Marxan_x64.exe")) # Sous Windows
     
     # traitement fichier de sortie marxan
     rout <- outputMarxanFiles(

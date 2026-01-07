@@ -1,0 +1,104 @@
+"enjeu","enjeu_details","protection_reglementaire","classe","nom_binomial","redondance","nom_vernaculaire","cd_nom","cd_hic","façade","conv_bcn","conv_osp","drct_hff","iucn_red","regl_restau","enjeux_dsf_dcsmm","emv","arrt_prioritaires"
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Antipathes dichotoma Pallas, 1766",NA,"Corail noir",374982,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile","prioritaire","Bivalves","Lithophaga lithophaga (Linnaeus, 1758)",NA,"Datte de mer",64357,"1027","MED","Barc",NA,"DHFF",NA,"Esp RR Mollusques",NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)",NA,NA,"Ellisella paraplexauroides",NA,NA,NA,NA,NA,NA,"LR Med VU",NA,NA,NA,NA
+"espece","sessile","prioritaire","Crustacés","Scyllarides latus (Latreille, 1803)",NA,"Grande cigale de mer",18445,"1090","MED","Barc",NA,"DHFF",NA,"Esp RR Crustacés",NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile","prioritaire","Bivalves","Pinna nobilis (Linnaeus, 1758)",NA,"Grande nacre",64365,"1028","MED","Barc",NA,"DHFF",NA,"Esp RR Mollusques",NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile","prioritaire","Bivalves","Pinna rudis Linnaeus, 1758",NA,"Huître  ",199181,NA,"MED","Barc",NA,NA,NA,NA,NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile",NA,"Bivalves","Ostrea edulis Linnaeus, 1758",NA,"huître plate",64422,NA,NA,NA,"Ospar",NA,NA,NA,NA,NA,NA
+"espece","sessile","prioritaire","Gastéropodes","Eupaludestrina scamandri (Boeters, Monod & Vala, 1977)",NA,"Hydrobie du Scamandre",971472,NA,"MED",NA,NA,NA,NA,NA,NA,NA,"Arrêté interministériel du 23 avril 2007 fixant la liste des mollusques protégés sur l'ensemble du territoire et les modalités de leur protection"
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)",NA,NA,"Madrepora oculata",378978,NA,NA,NA,NA,NA,"LR Med EN",NA,NA,NA,NA
+"espece","sessile","prioritaire","Echinodermes (Etoiles de mer, oursins et concombres de mer)","Centrostephanus longispinus (Philippi, 1845)",NA,"Oursin diadème",159448,"1008","MED","Barc",NA,"DHFF",NA,"Esp RR Echinodermes",NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile",NA,"Echinodermes (Etoiles de mer, oursins et concombres de mer)","Paracentrotus lividus (Lamarck, 1816)",NA,"Oursin violet",28441,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Patella aspera Röding, 1798",NA,"patelle des Azores",61832,NA,NA,NA,"Ospar",NA,NA,NA,NA,NA,NA
+"espece","sessile","prioritaire","Gastéropodes","Patella ferruginea Gmelin, 1791",NA,"Patelle géante",61841,"1012","MED","Barc",NA,"DHFF",NA,"Esp RR Mollusques",NA,NA,"Arrêté interministériel du 20 décembre 2004 fixant la liste des animaux de la faune marine protégés sur l'ensemble du territoire (JORF 7 janvier 2005, p. 325) (modifié par l'arrêté du 29 juillet 2005, JORF 8 novembre 2005, p. 17531) "
+"espece","sessile",NA,"Gastéropodes","Nucella lapillus (Linnaeus, 1758)",NA,"Pourpre",62580,NA,NA,NA,"Ospar",NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Bivalves","Arctica islandica (Linnaeus, 1767)",NA,"Praire d’Islande",383849,NA,NA,NA,"Ospar",NA,NA,NA,NA,NA,NA
+"espece","sessile","prioritaire","Angiospermes","Cymodocea nodosa (Ucria) Asch., 1869",NA,NA,93774,NA,"MED","Barc",NA,NA,NA,NA,NA,NA,"Arrêté du 19 juillet 1988 relatif à la liste des espèces végétales marines protégées (code CD_DOC 703)"
+"espece","sessile",NA,"Angiospermes","Zostera noltei Hornem., 1832",NA,NA,674883,NA,"MED","Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria funkii (Schiffner ex Gerloff & Nizamuddin) Molinari & Guiry, 2020",NA,NA,1002339,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Aplysina aerophoba (Nardo, 1833)",NA,NA,71856,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Aplysina cavernicola (Vacelet, 1959)",NA,NA,71857,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Lycopodina hypogea (Vacelet & Boury-Esnault, 1996)",NA,NA,828923,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Echinodermes (Etoiles de mer, oursins et concombres de mer)","Asterina pancerii (Gasco, 1870)",NA,NA,360179,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires - Scléractiniaires","Astroides calycularis (Pallas, 1766)",NA,NA,371925,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Axinella cannabina (Esper, 1794)",NA,NA,71125,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Axinella polypoides Schmidt, 1862",NA,NA,71130,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Chlorophytes et Charophytes","Caulerpa prolifera (Forssk.) J.V. Lamour., 1809",NA,NA,368618,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Charonia lampas (Linnaeus, 1758)",NA,NA,368944,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira aurantia Kützing, 1843",NA,NA,1005397,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira compressa (Esper) Gerloff & Nizamuddin, 1975",NA,NA,365567,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira crinitophylla Erceg., 1952",NA,NA,365559,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira foeniculacea (L.) Grev., 1830","Cystoseira foeniculacea f. tenuiramosa (Erceg.) A.Gómez Garreta, M.C.Barceló, M.A.Ribera & J.Rull Lluch, 2001 (CD_nom : 650322) Conv. Barc.",NA,72652,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira humilis Schousboe ex Kütz., 1860","Cystoseira humilis var. myriophylloides (Sauv.) J.H.Price & D.M.John, 1978 (CD_nom : 627496) Conv. Barc.",NA,365554,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira montagnei var. compressa (Ercegovic) M.Verlaque, A.Blanfuné, C.F.Boudouresque, T.Thibaut & L.N.Sellam, 2017",NA,NA,1005403,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira platyclada Sauv., 1912",NA,NA,365578,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira schiffneri Hamel, 1939",NA,NA,365564,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Cystoseira selaginoides Naccari, 1828",NA,NA,793351,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria amentacea (C.Agardh) Molinari & Guiry, 2020",NA,NA,1002335,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria brachycarpa (J.Agardh) Molinari & Guiry, 2020",NA,NA,1002338,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria crinita (Duby) Molinari & Guiry, 2020",NA,NA,1002337,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria mediterranea (Sauv.) Molinari & Guiry, 2020",NA,NA,1002336,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria selaginoides (L.) Molinari & Guiry, 2020",NA,NA,1005401,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Ericaria zosteroides (C.Agardh) Molinari & Guiry, 2020",NA,NA,1002355,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria baccata (S.G.Gmelin) Molinari & Guiry, 2020",NA,NA,1005395,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria barbata (Stackh.) Kuntze, 1891",NA,NA,1002329,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria elegans (Sauv.) Molinari & Guiry, 2020",NA,NA,1005393,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria montagnei (J.Agardh) Kuntze, 1891","Gongolaria montagnei var. tenuior (Erceg.) Molinari & Guiry, 2020 (CD_nom : 1002344) Conv. Barc.",NA,1002342,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria sauvageauana (Hamel) Molinari & Guiry, 2020",NA,NA,1002348,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria squarrosa (De Not.) Kuntze, 1891",NA,NA,1002346,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Gongolaria usneoides (L.) Molinari & Guiry, 2020",NA,NA,1002349,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Treptacantha nodicaulis (Withering) Orellana & Sansón, 2019",NA,NA,943646,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Dendropoma cristatum (Biondi, 1859)",NA,NA,549834,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Naria spurca (Linnaeus, 1758)",NA,NA,914325,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Geodia cydonium (Jameson, 1811)",NA,NA,70825,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Gymnogongrus crenulatus (Turner) J.Agardh, 1851",NA,NA,72837,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Hippospongia communis (Lamarck, 1814)",NA,NA,71782,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Crustacés","Homarus gammarus (Linnaeus, 1758)",NA,NA,18427,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Bryozoaires","Hornera lichenoides (Linnaeus, 1758)",NA,NA,383308,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Felicinia spathulata (J.Agardh) L.Le Gall & A.Vergés, 2018",NA,NA,943470,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Laminaria rodriguezii Bornet, 1888",NA,NA,365549,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Lithophyllum byssoides (Lam.) Foslie, 1900",NA,NA,365455,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Luria lurida (Linnaeus, 1758)",NA,NA,62501,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Crustacés","Maja squinado (Herbst, 1788)",NA,NA,350518,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Episcomitra zonata (Marryat, 1818)",NA,NA,889199,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Echinodermes (Etoiles de mer, oursins et concombres de mer)","Ophidiaster ophidianus (Lamarck, 1816)",NA,NA,381189,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Crustacés","Palinurus elephas (Fabricius, 1787)",NA,NA,18441,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Petrobiona massiliana Vacelet & Lévi, 1958",NA,NA,71990,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Bivalves","Pholas dactylus Linnaeus, 1758",NA,NA,64754,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Ranella olearium (Linnaeus, 1758)",NA,NA,62571,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Sarcotragus foetidus Schmidt, 1862",NA,NA,526092,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Sarcotragus pipetta (Schmidt, 1868)",NA,NA,528968,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Sargassum acinarium (L.) Setch., 1933",NA,NA,366286,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Sargassum flavifolium Kütz., 1849",NA,NA,73306,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Sargassum hornschuchii C.Agardh, 1820",NA,NA,543195,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Ochrophytes (algues brunes)","Sargassum trichocarpum J.Agardh, 1889",NA,NA,366287,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Savalia savaglia (Bertoloni, 1819)",NA,NA,530134,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Schimmelmannia schousboei (J.Agardh) J.Agardh, 1851",NA,NA,368509,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Crustacés","Scyllarus arctus (Linnaeus, 1758)",NA,NA,18447,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Crustacés","Scyllarus pygmaeus (Bate, 1888)",NA,NA,348274,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Sphaerococcus rhizophylloides J.J.Rodríguez y Femenías, 1895",NA,NA,366159,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Spongia lamella Schulze, 1879",NA,NA,720766,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Spongia officinalis Linnaeus, 1759",NA,NA,71774,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Spongia zimocca Schmidt, 1862",NA,NA,71778,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Tenarea tortuosa (Esper) M.Lemoine, 1910",NA,NA,552767,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Tethya aurantium (Pallas, 1766)",NA,NA,70966,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Eponges","Tethya citrina Sarà & Melone, 1965",NA,NA,70968,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Rhodophytes - Algues vertes et rouges","Titanoderma ramosissimum (Heydrich) Bressan & Cabioch, 2004",NA,NA,777027,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Tonna galea (Linnaeus, 1758)",NA,NA,62560,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Gastéropodes","Zonaria pyrum (Gmelin, 1791)",NA,NA,62503,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Angiospermes","Zostera marina L., 1753","Zostera marina var. marina (CD_nom : 621062) Conv. Barc. ; et Zostera marina var. angustifolia Hornem., 1820 (CD_nom : 621060) Conv. Barc.",NA,130673,NA,NA,"Barc",NA,NA,NA,NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires - Octocoralliaires","Funiculina quadrangularis (pennatulacea)",NA,NA,378942,NA,NA,NA,NA,NA,"LR Med VU",NA,NA,"EMV",NA
+"espece","sessile",NA,"Cnidaires - Octocoralliaires","Isidella elongata",NA,NA,381554,NA,NA,NA,NA,NA,"LR Med CR",NA,NA,"EMV",NA
+"espece","sessile",NA,"Cnidaires - Scléractiniaires","Dendrophyllia ramea",NA,NA,NA,NA,"ATL; MED",NA,NA,NA,"LR Med VU",NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Paranemonia vouliagmeniensi",NA,NA,NA,NA,"ATL; MED",NA,NA,NA,"LR Med EN",NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Pennatula phosphorea",NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med VU",NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Pennatula rubra",NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med VU",NA,NA,NA,NA
+"espece","sessile",NA,"Cnidaires (méduses coraux anémones)","Pteroeides spinosum",NA,NA,371965,NA,"ATL; MED",NA,NA,NA,"LR Med VU",NA,NA,NA,NA
+"espece","sessile",NA," ",NA,NA,"Autres espèces de poissons menacées : Mérou (menacée) Corb (vulnérable) ? ",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Espèces de fond",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Espèces fourrages",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Espèces prioritaires d’élasmobranches (Stéphan E. et Al.)",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Espèces prioritaires d’oiseaux marins (GISOM et AFB) ",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Populations de poissons exploitées soumises à la PCP",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA
+"espece","sessile",NA," ",NA,NA,"Thonidés, espadons",NA,NA,NA,NA,NA,NA,NA,NA,"Enjeux transversaux pour les espèces très mobiles",NA,NA

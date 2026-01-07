@@ -2,4 +2,6 @@
 .Rhistory
 .RData
 .Ruserdata
-/data
+/data/raw-data/shp/cotes_monde
+/data/derived-data
+/data/raw-data/TAXREF_v17_2024

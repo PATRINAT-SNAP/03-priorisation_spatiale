@@ -1,0 +1,26 @@
+Le projet R "priorisation_spatiale" est associée au rapport de SNAP rédigé par PatriNat. Il consiste à produire des figures pour ce rapport (principalement des cartes) reflétant des analyses réalisées dans le logiciel Marxan. Ces analyses consistent à adapter le travail de Léonard et al., 2020 aux ZEE françaises hexagonales. 
+
+Les données brutes utilisés pour ces analyses consistent en trois types d' "enjeux" associées à un maillage standard des façades Atlantique et Méditerranée de la France hexagonale. Les enjeux peuvent être des espèces marines mobiles, des espèces marines sessiles et des habitats marins. Dans tous les cas, la forme des données brutes d'enjeux sont des rasters de présence / absence. 
+
+La plupart des codes présents de ce projet sont des codes de paramétrages et préparation de données nécessaire au logiciel Marxan. Les fonctions à proprement parler qui sollicitent Marxan et ses sorties sont disponibles dans le dossier /R et sont les suivantes : 
+	FUN_conservationFeature.R
+	FUN_MarxanFilesGenerator.R
+	FUN_outputMarxanFiles.R
+	FUN_outputMarxanGraphs.R
+	FUN_planningUnits.R
+	FUN_sortiesMarxan.R
+	FUN_unitsVScf.R
+	
+Les codes regroupés dans le dossier /analyses sont identifiés par des numéros au début de leur noms, qui ne correspond pas à un order d'utilisation. L'ordre d'utilisation des codes est détaillé dans le code "01_make.R". Ce code appelle des codes d'initialisation comme :
+	"02_boot.R" : qui charge ou installe les paquets nécessaires à tous les autres codes et chargent toutes les fonctions personnalisées enregistrées dans le dossier /R; 
+	"03_import.R" : qui importe toutes les données nécessaires au bon déroulement des codes. 
+	
+Ces codes d'initialisation sont différents des codes de traitement qui déclenche les analyses à proprement parler. Dans notre cas, des analyses de priorisation spatiale à l'aide de Marxan. 
+
+Les codes peuvent être utilisés "manuellement" ou "en boucle". Les premiers permettent de définir manuellement les paramètres de Marxan ou les paramètres graphiques des cartes de sorties tandis que les seconds servent à faire tourner toutes les possibilités voulues (par exemple toutes les façades, toutes les zones considérées c.-à-d. toute la ZEE ou seulement les aires marines protégées... etc). 
+
+Les codes en boucle nécessitent la création d'un environnement local, d'où la présence des variables env_bool <- TRUE et env_ps <- new.env(). 
+
+On se concentre ici uniquement sur la boucle de la section II. a., pour activer Marxan après une sélection manuelle des paramètres. La plupart des codes appelés à partir de "04_marxan_parametrage_manuel.R" servent :
+	05_marxan_routine_bis.R : à sélectionner les paramètres voulus pour Marxan et pour les cartes de sorties, à créer le dossier de sortie pour Marxan (qui copie notamment le logiciel au bon endroit), à générer les fichiers nécessaire au fonctionnement de Marxan (planningUnits, unitsVScf, ...etc, on ne s'attarder pas ici à décrire les fichiers), à déclencher Marxan
+	06_marxan_visualisation_ter.R : à traiter ses sorties et à les convertir en carte. 

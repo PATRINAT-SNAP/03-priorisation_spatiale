@@ -1,0 +1,359 @@
+"enjeu","enjeu_details","protection_reglementaire","classe","nom_binomial","redondance","nom_vernaculaire","cd_nom","cd_hab","lb_code_v3","cd_hic","cd_eunis_2022","cd_ospar","façade","conv_bcn","conv_osp","drct_hff","iucn_red","regl_restau","enjeux_dsf_dcsmm","emv","aphn","arrt_prioritaires"
+"dubious","sessile","prioritaire","Cnidaires - Octocoralliaires","Corallium rubrum (Linnaeus, 1758)",NA,"Corail rouge",7445,NA,NA,"1001",NA,NA,"MED","Barc",NA,"DHFFannx5","LR Med EN","Esp RR Cnidaires","Hab Profonds","EMV",NA,NA
+"dubious","sessile",NA,"Echinodermes (Etoiles de mer, oursins et concombres de mer)",NA,NA,"Leptometra phalangium",371598,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"dubious","sessile","prioritaire"," ","Lithothamnium coralloides","Lithothamnion coralloides"," Maerl / maërl - Lithothamne",NA,NA,NA,"1376",NA,NA,"ATL",NA,NA,"DHFF",NA,"Esp RR Algues",NA,NA,NA,NA
+"dubious","sessile","prioritaire"," ","Phymatolithon calcareum",NA," Maerl / maërl - Phymatolithon",NA,NA,NA,"1377",NA,NA,"ATL",NA,NA,"DHFF",NA,"Esp RR Algues",NA,NA,NA,NA
+"dubious","sessile","prioritaire","Angiospermes","Posidonia oceanica","III.5.1. - Biocénose de l'herbier à Posidonia oceanica, III.5.1.a. - Récif barrière, herbier tigré, atoll / Biocénose de Posidonia oceanica (1120) MB2521 Écomorphose de l’herbier tigré de Posidonia oceanica (1120; 1130; 1160) ; MB2522 Écomorphose du récif barrière de l’herbier de Posidonia oceanica (1120; 1130; 1160) ; Arrêté du 19 juillet 1988 relatif à la liste des espèces végétales marines protégées (code CD_DOC 703)","Herbiers à Posidonie",NA,2708,"III.5.1., III.5.1.a.","1120-1","MB252",NA,"MED","Barc",NA,"DHFF",NA,"GTH 1","Hab Biogéniques",NA,"APHN","(P) Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000 et 
+Arrêté du 19 juillet 1988 relatif à la liste des espèces végétales marines protégées (code CD_DOC 703)"
+"habitat",NA,"prioritaire"," ",NA,NA," Agrégat d’éponges sur sédiment grossier du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME324",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Agrégat d’éponges sur sédiment hétérogène du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME422",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Agrégat d’éponges sur vase du bathyal inférieur atlantique (Ꝋ)",NA,NA,NA,NA,"MF622",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Agrégat d’éponges sur vase du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME623",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira amentacea (var. amentacea, var. stricta, var. spicata) (1170; 1160)",NA,NA,NA,NA,"MB1513",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira barbata (1170; 1160)",NA,NA,NA,NA,"MB1524",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira brachycarpa (1170; 1160)",NA,NA,NA,NA,"MB151F",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira compressa (1170; 1160)",NA,NA,NA,NA,"MB151W",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira corniculata (1170; 1160)",NA,NA,NA,NA,"MC1514",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira crinita (1170; 1160)",NA,NA,NA,NA,"MB151G",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira crinitophylla (1170; 1160) ",NA,NA,NA,NA,"MB151J",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira dubia (1170; 1160)",NA,NA,NA,NA,"MC1513",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira sauvageauana (1170; 1160)",NA,NA,NA,NA,"MB151H",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira spinosa (1170; 1160)",NA,NA,NA,NA,"MB151K",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira usneoides (1170; 1160)",NA,NA,NA,NA,"MC1512",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Cystoseira zosteroides (1170; 1160)",NA,NA,NA,NA,"MC1511",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Dictyopteris polypodioides (1170; 1160)",NA,NA,NA,NA,"MB151M",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Laminaria ochroleuca (1170; 1160)",NA,NA,NA,NA,"MC1518",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Laminaria rodriguezii sur fonds détritiques (1160)""",NA,NA,NA,NA,"MC3517",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à maerl (Lithothamnion corallioides et Phymatolithon calcareum) sur fonds dendritiques côtiers (1110)""",NA,NA,NA,NA,"MC3523",NA,"MED",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à maerl / maërl (= association à Lithothamnion corallioides et Phymatolithon calcareum) sur sables grossiers et graviers méditerranéens (1110; 1160)",NA,NA,NA,NA,"MB3522",NA,"MED",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à rhodolithes sur fonds détritiques côtiers (1110)",NA,NA,NA,NA,"MC3521",NA,"MED",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à rhodolithes sur sables grossiers et fins graviers sous influence des courants de fond (1110; 1160)",NA,NA,NA,NA,"MB3521",NA,"MED",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Sargassum spp. (1170; 1160)",NA,NA,NA,NA,"MC1515",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Association à Sargassum vulgare (1170; 1160)",NA,NA,NA,NA,"MB151L",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénose de coraux froids mixtes sur roche du bathyal inférieur atlantique (1170)",NA,NA,NA,NA,"MF121",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénose de coraux froids mixtes sur sédiment grossier du bathyal inférieur atlantique (Ꝋ)",NA,NA,NA,NA,"MF321",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénose de coraux froids mixtes sur sédiment grossier du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME322",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénose de la roche du rebord continental méditerranéen (1170)",NA,NA,NA,NA,"MD151",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses à éponges sur roche circalittorale au large des côtes atlantiques (1170)",NA,NA,NA,NA,"MD121",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses à éponges sur roche du bathyal supérieur atlantique (1170)",NA,NA,NA,NA,"ME122",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de coraux froids mixtes sur roche du bathyal supérieur atlantique (1170)",NA,NA,NA,NA,"ME123",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de laminaires et d’algues sur roche infralittorale atlantique (1170; 1160)",NA,NA,NA,NA,"MB121",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de laminaires et d’algues sur roche infralittorale atlantique perturbée ou affectée par les sédiments (1170; 1160)",NA,NA,NA,NA,"MB123",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de laminaires et d’algues sur sable infralittoral atlantique (1160)",NA,NA,NA,NA,"MB521",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de laminaires et d’algues sur sédiment grossier infralittoral atlantique (1160)",NA,NA,NA,NA,"MB321",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses de laminaires sur roche infralittorale atlantique en milieu à salinité variable (1170; 1130; 1160)",NA,NA,NA,NA,"MB124",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses des grottes et surplombs circalittoraux atlantiques (8330; 1170)",NA,NA,NA,NA,"MC126",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses faunistiques sur roche circalittorale atlantique en milieu à salinité variable (1170; 1130)",NA,NA,NA,NA,"MC124",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Biocénoses végétales sur vase infralittorale atlantique (1160)""",NA,NA,NA,NA,"MB621",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Champ de corail dressé sur vase du bathyal inférieur atlantique (Ꝋ)""",NA,NA,NA,NA,"MF623",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Champ de corail dressé sur vase du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME624",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Anthipatella subpinnata et algues rouges clairsemées (1170; 1160)",NA,NA,NA,NA,"MC151F",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Astroides calycularis (1170; 1160)",NA,NA,NA,NA,"MB151Q",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Eunicella cavolini (1170; 1160)",NA,NA,NA,NA,"MC1519",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Eunicella singularis",NA,NA,NA,NA,"MC151A",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à grandes éponges et algues rouges clairsemées (1170; 1160)",NA,NA,NA,NA,"MC151G",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Leptogorgia sarmentosa (1170; 1160)",NA,NA,NA,NA,"MC151E",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Leptopsammia pruvoti (8330; 1170)",NA,NA,NA,NA,"MC1523",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Faciès à Paramuricea clavata (1170; 1160)",NA,NA,NA,NA,"MC151B",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de bivalves dans la zone circalittorale atlantique (1170)""",NA,NA,NA,NA,"MC223",NA,"ATL",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de bivalves dans la zone infralittorale atlantique (1170; 1130; 1160)",NA,NA,NA,NA,"MB222",NA,"ATL",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de coraux froids dans la zone circalittorale atlantique (1170)",NA,NA,NA,NA,"MC222",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de coraux froids dans la zone circalittorale au large des côtes atlantiques (1170)",NA,NA,NA,NA,"MD221",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de coraux froids du bathyal inférieur atlantique (1170)",NA,NA,NA,NA,"MF221",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Récifs de coraux froids du bathyal supérieur atlantique (1170)",NA,NA,NA,NA,"ME221",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable circalittoral atlantique (1110; 1160)",NA,NA,NA,NA,"MC52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable circalittoral au large des côtes atlantiques (Ꝋ)",NA,NA,NA,NA,"MD52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable circalittoral au large des côtes de la Méditerranée  (Ꝋ)",NA,NA,NA,NA,"MD55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable circalittoral méditerranéen (1110; 1160)",NA,NA,NA,NA,"MC55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable du bathyal inférieur atlantique (Ꝋ)",NA,NA,NA,NA,"MF52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable du bathyal inférieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"MF55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable du bathyal supérieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"ME55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable infralittoral atlantique (1110; 1130; 1150; 1160)",NA,NA,NA,NA,"MB52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable infralittoral méditerranéen (1110; 1130; 1150; 1160)",NA,NA,NA,NA,"MB55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable intertidal atlantique (1130; 1140; 1160)",NA,NA,NA,NA,"MA52",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sable intertidal méditerranéen (1130; 1140; 1160)",NA,NA,NA,NA,"MA55",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier circalittoral atlantique (1110; 1160)",NA,NA,NA,NA,"MC32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier circalittoral au large des côtes atlantiques (Ꝋ)",NA,NA,NA,NA,"MD32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier circalittoral au large des côtes de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"MD35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier de l’infralittoral méditerranéen (1110; 1160)",NA,NA,NA,NA,"MB35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier du bathyal inférieur atlantique (Ꝋ)",NA,NA,NA,NA,"MF32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier du bathyal inférieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"MF35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier du bathyal supérieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"ME35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier du circalittoral méditerranéen (1110; 1160)",NA,NA,NA,NA,"MC35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment grossier infralittoral atlantique (1110; 1130; 1160)",NA,NA,NA,NA,"MB32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène circalittoral atlantique (1110; 1160)",NA,NA,NA,NA,"MC42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène circalittoral au large des côtes atlantiques (Ꝋ)",NA,NA,NA,NA,"MD42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène circalittoral au large des côtes de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"MD45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène de l’infralittoral méditerranéen (Ꝋ)",NA,NA,NA,NA,"MB45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène du bathyal inférieur atlantique (Ꝋ)",NA,NA,NA,NA,"MF42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène du bathyal inférieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"MF45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène du bathyal supérieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"ME45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène du circalittoral méditerranéen (Ꝋ)",NA,NA,NA,NA,"MC45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène infralittoral atlantique (1110; 1130; 1150; 1160)",NA,NA,NA,NA,"MB42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène intertidal atlantique (1130; 1140; 1160)",NA,NA,NA,NA,"MA42",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sédiment hétérogène intertidal méditerranéen (1140; 1160)",NA,NA,NA,NA,"MA45",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur roche circalittorale atlantique (1170; 1180)",NA,NA,NA,NA,"MC127",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur roche circalittorale au large des côtes atlantiques (1170)",NA,NA,NA,NA,"MD122",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur roche infralittorale atlantique (1170; 1160; 1180)",NA,NA,NA,NA,"MB128",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur vase circalittorale atlantique (1160)",NA,NA,NA,NA,"MC622",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur vase circalittorale au large des côtes atlantiques (Ꝋ)""",NA,NA,NA,NA,"MD622",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Sources hydrothermales et sources de fluide froid sur vase infralittorale atlantique (1130; 1160)",NA,NA,NA,NA,"MB627",NA,"ATL",NA,NA,NA,NA,"GTH 6",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase circalittorale atlantique (1160)",NA,NA,NA,NA,"MC62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase circalittorale au large des côtes atlantiques (Ꝋ)",NA,NA,NA,NA,"MD62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase circalittorale au large des côtes de la Méditerranée  (Ꝋ)",NA,NA,NA,NA,"MD65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase circalittorale méditerranéenne (1130; 1160)",NA,NA,NA,NA,"MC65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase du bathyal inférieur atlantique (Ꝋ)""",NA,NA,NA,NA,"MF62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase du bathyal inférieur de la Méditerranée (Ꝋ)""",NA,NA,NA,NA,"MF65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase du bathyal supérieur atlantique (Ꝋ)",NA,NA,NA,NA,"ME62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase du bathyal supérieur de la Méditerranée (Ꝋ)",NA,NA,NA,NA,"ME65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase infralittorale atlantique (1110; 1130; 1160)",NA,NA,NA,NA,"MB62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase infralittorale méditerranéenne (1130; 1150)",NA,NA,NA,NA,"MB65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase intertidale atlantique (1130; 1140; 1160)",NA,NA,NA,NA,"MA62",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA," Vase intertidale méditerranéenne (1130; 1140; 1150; 1160)",NA,NA,NA,NA,"MA65",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat","substrat_meuble",NA," ",NA,NA,"Agregations d'actiniaires sur sediments bathyaux",NA,26517,"E3-4",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"Non EMV",NA,NA
+"habitat","substrat_meuble",NA," ","Tube-dwelling anemone aggregations",NA,"Agregations de cerianthaires sur sediments bathyaux",NA,26516,"E3-3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_meuble",NA," ","Tube-dwelling anemone aggregations",NA,"Agregations de cerianthaires sur sediments bathyaux",NA,26516,"E3-3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Stalked crinoid fields",NA,"Agrégations de crinoïdes pédonculés sur roches bathyales",NA,26533,"E1-2.1","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Agrégations d'éponges ",NA,NA,"E1-1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Agrégats d'éponges en eaux profondes",NA,NA,"E1-1, E3-1",NA,NA,"2","ATL",NA,"Ospar",NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"algues infralittorales ",NA,NA,"III.6.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Antipatharia",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Antipathella subpinnata",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Antipathes dichotoma",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Antipathes sp.",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Aplysina cavernicola",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Caulerpa prolifera sur herbier de Posidonia (1120; 1130; 1160)",NA,NA,NA,NA,"MB2524",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Cymodocea nodosa sur sables fins bien calibrés (1110; 1130; 1160)",NA,NA,NA,NA,"MB5521",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Cymodocea nodosa sur sables vaseux superficiels de mode calme (1110; 1130; 1160)",NA,NA,NA,NA,"MB5534",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Association à Cystoseira ",NA,NA,"III.6.1.a,b,c,d,e. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Cystoseira tamariscifolia et Saccorhiza polyschides (1170; 1160)",NA,NA,NA,NA,"MB1512",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Fucus virsoides (1160; 1170)",NA,NA,NA,NA,"MA1548",NA,"MED",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Association à Laminaria rodriguezii sur DC",NA,NA,"IV.2.2.g",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Association à Laminaria rodriguezii sur roche ",NA,NA,"IV.3.1.c. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,"III.3.1.a. - Association à rhodolithes sur SGBV (Lithophyllum dentatum, Lithophyllum racemus, Lithophyllum incrustans), IV.2.2.b. - Association à rhodolithes sur DC (Lithothamnion spp., Neogoniolithon mamillosum, III.3.2.b. - Association à rhodolithes sur SGCF (Lithophyllum racemus et Lithothamnion spp.) Spongites fruticulosa)","Association à Rhodolithes",NA,NA,"III.3.1.a., IV.2.2.b., III.3.2.b. ",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à rhodolithes sur sables grossiers et fins graviers brassés par les vagues (1110; 1160)",NA,NA,NA,NA,"MB3511",NA,"MED",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Ruppia cirrhosa et/ou Ruppia maritima sur sable (1110; 1130; 1160)",NA,NA,NA,NA,"MB5541",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Zostera marina en milieu euryhalin et eurytherme (1110; 1130; 1160)""",NA,NA,NA,NA,"MB5545",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Zostera noltei en milieu euryhalin et eurytherme sur sable (1110; 1130; 1160)",NA,NA,NA,NA,"MB5544",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Association à Zostera noltei sur sables vaseux superficiels de mode calme (1110; 1130; 1160)",NA,NA,NA,NA,"MB5535",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Autres scléractiniaires : Coraux jaunes et solitaires",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs à Lanice ",NA,NA,"A5-4.5.1, B5-1.5 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs à Pygospio elegans ",NA,NA,"A5-4.5.3 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Bancs de maërl",NA,NA,"B3-4, B6-2",NA,NA,"11","ATL",NA,"Ospar",NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,"III.3.2.a. - Association du maërl sur SGCF (Lithothamnion corallioides et Phymatolithon calcareum), IV.2.2.a. - Association du maërl sur DC (Lithothamnion corallioides et Phymatolithon calcareum)","Bancs de maërl",NA,NA,"III.3.2.a., IV.2.2.a.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de maërl ",NA,NA,"B3-4 et B6-3 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Bancs de maerl / maërl sur sédiment grossier infralittoral atlantique (1110; 1160)",NA,NA,NA,NA,"MB322",NA,"ATL",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Bancs de maerl / maërl sur sédiment hétérogène infralittoral atlantique (1110; 1160)",NA,NA,NA,NA,"MB421",NA,"ATL",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Bancs de maerl / maërl sur sédiment vaseux infralittoral atlantique (1110; 1160)""",NA,NA,NA,NA,"MB622",NA,"ATL",NA,NA,NA,NA,"GTH 4",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de Modiolus modiolus",NA,NA,NA,NA,NA,"12",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de Modiolus modiolus ",NA,NA,"C2-1.2.1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de moules intertidaux sur sédiments ",NA,NA,"A2-1.2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Bancs de moules subtidal",NA,NA,"B2-1, C2-1.1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de Musculus discors ",NA,NA,"C2-1.2.2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs de Pouce-pieds ",NA,NA,"A1-3.1.4 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Bancs de sable à faible couverture permanente d'eau marine",NA,2707,NA,"1110",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat",NA,NA," ",NA,NA,"Bancs d'huîtres du bathyal ",NA,NA,"E2-2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Bancs d'Ostrea edulis",NA,NA,"B2-3.1",NA,NA,"5","ATL",NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Bancs d'Ostrea edulis ",NA,NA,"B2-2.1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Bancs intertidaux de Mytilus edulis sur les sédiments mixtes et sableux",NA,NA,"A2-1",NA,NA,"14",NA,NA,"Ospar",NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Banquette à Lanice ",NA,NA,"B4-1.5, A4-2.3.1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Banquettes à Haploops ",NA,NA,"B6-1.13 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Banquettes à Haploops sur vases sableuses circalittorales côtières",NA,NA,"C5-1.8",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Biocénoses à couverture végétale d'algues brunes autre que les laminaires ",NA,NA,"B1-5.2.8 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Biocénoses à couverture végétale d'algues rouges ",NA,NA,"B1-1.1.3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Biocénoses à Laminaires ",NA,NA,"B1-1.2.2, B1-3, B1-4, B1-5 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Biocénoses d’algues sur roche intertidale atlantique en milieu marin (1160; 1170; 1130)",NA,NA,NA,NA,"MA123",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Biocénoses de moules et/ou de balanes avec algues sur roche intertidale atlantique (1160; 1170)",NA,NA,NA,NA,"MA124",NA,"ATL",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Biocénoses de Mytilus edulis et/ou de balanes sur roche intertidale atlantique exposée aux vagues (1160; 1170)",NA,NA,NA,NA,"MA122",NA,"ATL",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,"V.3.1.a. - Faciès à Viminella flagellum, V.3.1.b. - Faciès à Callogorgia verticillata, V.3.1.c. - Faciès à Acanthogorgia hirsuta","Biocénoses particulières des roches bathyales : gorgones fouet et octocoralliaires, huîtres",NA,NA,"V.3.1.a., V.3.1.b.,  V.3.1.c.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Cailloutis sublittoraux ",NA,NA,"A4-2.3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Callogorgia verticillata",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA,"Cnidaires - Scléractiniaires",NA,NA,"Caryophyllia sp.",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","particulier",NA," ",NA,NA,"Champs de bloc",NA,NA,"A1-8, B1-2",NA,NA,NA,NA,NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Champs de blocs de la frange infralittorale ",NA,NA,"B1-2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Champs de blocs médiolittoral ",NA,NA,"B1-2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Colonies d’oiseaux marins et zones d’alimentation",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Colonies de pennatules et mégafaune fouisseuse",NA,NA,"C5-2.5, C5-2.6, C6-2.5, E3-8.4",NA,NA,"7","ATL",NA,"Ospar",NA,NA,NA,"Hab Profonds, Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Colonies de phoques et zones d’alimentation",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Non-reefal scleractinian aggregations",NA,"Colonies isolées de Madrepora, Lophelia ou mixte sur roches bathyales",NA,26531,"E1-6.1.1
+","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","particulier",NA," ",NA,NA,"Communautés des calcaires du littoral",NA,NA,"A1-3.3 ",NA,NA,"10","ATL",NA,"Ospar",NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat","particulier",NA," ","Coralligène",NA,"Coralligène",NA,NA,"IV.3.1., IV.3.2.","1170-14",NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Coraux profonds ",NA,NA,"V.3.1.d. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Cuvettes en milieu rocheux ",NA,NA,"A1-6 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat","particulier",NA," ",NA,"III.2.2.a. - Association à Cymodocea nodosa sur SFBC, III.1.1.e. - Association à Cymodocea nodosa, III.1.1.d. - Association à Zostera marina, III.1.1.c. - Association à Zostera noltei","Cymodocea nodosa, Zostera noltei, Caulerpa prolifera et Caulerpa ollivieri",NA,NA,"III.2.2a., III.2.3.a., III.1.1.e., III.1.1.d., III.1.1.c.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Debris coraux",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Debris_coquilles",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Debris_Lp_Mo",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Dendrophyllia cornigera",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med EN",NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Dendrophyllia cornigera_thana",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Dendrophyllia cornigera_vivants",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Desmophyllum dianthus_thana",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med EN",NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Desmophyllum dianthus_vivant",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"détritique côtier (DC) ",NA,NA,"IV.2.2. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,"APHN",NA
+"habitat",NA,NA," ",NA,NA,"détritique médiolittoral (DM) ",NA,NA,"II.3.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Domaine vital des groupes sédentaires de grands dauphins",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Dorsales océaniques comportant des sources/champs de sources hydrothermales",NA,NA,NA,NA,NA,"3",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Dunes hydrauliques du plateau et du haut de talus",NA,NA,NA,NA,NA,NA,"ATL; MED",NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Encorbellement à Lithophyllum ",NA,NA,"II.4.2.a. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Eponges",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","particulier",NA," ",NA,"6 biocénoses : IV.3.1.a. ;  III.6.1.a. à  III.6.1.e.","Espèces associée aux récifs […] ceinture de cystoseires",NA,NA,"IV.3.1.a., III.6.1.a. à  III.6.1.e.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Estuaires",NA,2709,NA,"1130",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat","substrat_dur",NA," ",NA,NA,"Eunicella verrucosa",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","particulier",NA," ",NA,NA,"Faciès à Antipathaires et/ou gorgonaires ",NA,NA,"V.3.1.f. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,"prioritaire"," ","Cladocora caespitosa",NA,"Faciès à Cladocora caespitosa (1170; 1160)",360717,NA,"III.6.1.y.",NA,"MB151E",NA,"MED",NA,NA,NA,"LR Med EN","GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès à Corallium rubrum (8330; 1170)",NA,NA,NA,NA,"MC1522",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès à Mytilus galloprovincialis (1170; 1160)""",NA,NA,NA,NA,"MB1514",NA,"MED",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès à Mytilus galloprovincialis dans des eaux enrichies en matières organiques (1160; 1170)",NA,NA,NA,NA,"MA1544",NA,"MED",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès à Pheronema carpenteri du bathyal supérieur méditerranéen (Ꝋ)",NA,NA,NA,NA,"ME6514",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès de mattes mortes de Posidonia oceanica sans épiflore importante (1120; 1130; 1160)",NA,NA,NA,NA,"MB2523",NA,"MED",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Faciès des grandes éponges",NA,NA,"V.3.1.e.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès des vases compactes du bathyal inférieur méditerranéen à Isidella elongata (Ꝋ)""",NA,NA,NA,NA,"MF6513",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès des vases gluantes à Alcyonium palmatum et Parastichopus regalis sur vase circalittorale (1160)",NA,NA,NA,NA,"MC6514",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès des vases gluantes à Alcyonium palmatum et Parastichopus regalis sur vase du circalittoral inférieur (Ꝋ)",NA,NA,NA,NA,"MD6512",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès des vases sableuses du bathyal inférieur méditerranéen à Thenea muricata (Ꝋ)",NA,NA,NA,NA,"MF6511",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Faciès et association de la biocénose coralligène (en enclave) (1170; 1160)",NA,NA,NA,NA,"MB151α",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Fonds à Ampeliscidés ",NA,NA,"B5-3.12, B6-1.5, B6-1.12, C5-2.4 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"fonds détritiques du large (DL) ",NA,NA,"IV.2.3. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,"APHN",NA
+"habitat",NA,NA," ",NA,NA,"fonds détritiques envasés (DE) ",NA,NA,"IV.2.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,"APHN",NA
+"habitat",NA,NA," ",NA,NA,"Forêt de Laminaires",NA,30573,NA,NA,NA,"18",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Fucales sur roche intertidale atlantique en milieu à salinité variable (1170; 1130)",NA,NA,NA,NA,"MA125",NA,"ATL",NA,NA,NA,NA,"GTH 2",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"galets infralittoraux (GI) ",NA,NA,"III.4.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Gorgone Callogorgia verticillata ",NA,NA,"V.3.1.b. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds","EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Gorgones",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Gorgones-fouet Viminella flagellum ",NA,NA,"V.3.1.a. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Grandes criques et baies peu profondes",NA,2712,NA,"1160",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat","particulier","prioritaire"," ",NA,"II.4.3. - Biocénose des grottes médiolittorales (GM), IV.3.3. - Biocénose des grottes semi-obscures (GSO), IV.3.4. - Biocénose des grottes et boyaux à obscurité totale (GO)","grottes",NA,NA,"II.4.3., IV.3.3., IV.3.4.","8330",NA,NA,"MED",NA,NA,"DHFF",NA,NA,"Hab Rocheux",NA,NA,"Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat",NA,NA," ",NA,NA,"grottes et boyaux à obscurité totale (GO) ",NA,NA,"IV.3.4. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat","particulier","prioritaire"," ",NA,NA,"Grottes marines submergées ou semi-submergées",NA,NA,"A1-7, B1-9, C1-9","8330",NA,NA,"ATL",NA,NA,"DHFF",NA,NA,"Hab Rocheux",NA,NA,"Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat",NA,NA," ",NA,NA,"grottes médiolittorales (GM) ",NA,NA,"II.4.3. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"grottes semi-obscures (GSO) ",NA,NA,"IV.3.3.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Grottes, surplombs et fissure ",NA,NA,"A1-7, B1-7, B1-9, C1-9 et D1,4 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitat à Haploops",NA,NA,NA,NA,NA,"17","ATL",NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitats à coraux froids ",NA,NA,"D1-2, D2, E1-6 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Habitats biogènes circalittoraux au large des côtes de la Méditerranée (1170)",NA,NA,NA,NA,"MD25",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitats biogéniques ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitats profonds",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitats rocheux",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Habitats sédimentaires",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Herbiers à Zostera marina ",NA,NA,"A3-4, A5-7, B4-4, B4-5 et B5-5 ",NA,NA,"8,1","ATL",NA,"Ospar",NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Herbiers à Zostera noltei ",NA,NA,"A4-6, A5-5, A5-6, A6-4 ",NA,NA,"8,2","ATL",NA,"Ospar",NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Herbiers de Cymodocea",NA,NA,NA,NA,NA,"16",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat","substrat_meuble",NA," ",NA,NA,"Isidella elongata",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Hard-bottom gorgonian and black coral gardens",NA,"Jardins d'Acanella cf. arbuscula sur roches bathyales",NA,26566,"E1-6.3.5","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Hard-bottom gorgonian and black coral gardens",NA,"Jardins d'antipathaires et/ou de gorgones sur roches bathyales",NA,26561,"E1-6.3","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","particulier",NA," ",NA,NA,"Jardins de coraux",NA,NA,"E1-6, E3-8",NA,NA,"15",NA,NA,"Ospar",NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA,NA,NA,NA,"Jardins de coraux sur substrat meuble",NA,26569,NA,NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,NA,"APHN",NA
+"habitat","substrat_meuble",NA," ","Sea pen fields",NA,"Jardins de Funiculina quadrangularis sur sédiments bathyaux",NA,26576,"E3-8.4.1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Non-reefal scleractinian aggregations",NA,"Jardins d'Enallopsammia cf. rostrata sur roches bathyales",NA,26558,"E1-6.2.1","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Lagune euryhaline et eurytherme (LEE) ",NA,NA,"III.1.1.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Lagunes côtières",NA,2711,NA,"1150",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","(P) Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat","particulier",NA," ",NA,NA,"Laminaires ",NA,NA,"A1-6.2.2.2, B1-1.2.1, B1-1.2.2, B1-3, B1-4, B1-6.1, B1-8.1.1, B6-1.8, B6-2.3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Leiopathes glaberrima",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med EN",NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Les producteurs primaires, secondaires, et les espèces fourrages",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Cond. Hydro, hab pélagiq et réseaux trophiq",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Lophelia pertusa",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med EN",NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Maërl sur SGCF ",NA,NA,"III.3.2.a. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ","Lophelia pertusa/Madrepora oculata reef. Cold-water coral reef",NA,"Massifs bathyaux de Madrepora et Lophelia",NA,26554,"E2-1.2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Colonial scleractinians on rocky outcrops",NA,"Massifs bathyaux de Madrepora et Lophelia",NA,26554,"E2-1.2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ","Hard-bottom coral garden: Colonial scleractinians on rocky outcrops",NA,"Massifs bathyaux de Solenosmilia",NA,26555,"E2-1.3",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Monticules de carbonate",NA,NA,NA,NA,NA,"1",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Monts sous-marins",NA,NA,NA,NA,NA,"6",NA,NA,"Ospar",NA,NA,NA,"Structure géomorphologique",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Moulières sur roches et blocs ",NA,NA,"A2-1.1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Neopycnodonte cochlear",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Neopycnodonte cochlear_vivant",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Neopycnodonte sp_debris",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Neopycnodonte sp_vivant",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Neopycnodonte zibrowii_thana",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Nidification de limicoles et zones d’alimentation",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Paramuricea clavata",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,"LR Med VU",NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Paramuricea clavata et Eunicella cavolini",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Parantipathes larix",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Parantipathes sp.",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat","substrat_meuble",NA," ",NA,NA,"Pennatules SM",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Plates-formes coralligènes (1170)",NA,NA,NA,NA,"MC251",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Populations localement importantes d’élasmobranches",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Populations localisées d’invertébrés benthiques protégés et/ou exploitées",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Prairies sous-marines sur sable infralittoral atlantique (1110; 1150; 1160)""",NA,NA,NA,NA,"MB522",NA,"ATL",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Prairies sous-marines sur sable intertidal atlantique (1140; 1160)",NA,NA,NA,NA,"MA522 ",NA,"ATL",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Prairies sous-marines sur vase intertidale atlantique (1140; 1160)",NA,NA,NA,NA,"MA623",NA,"ATL",NA,NA,NA,NA,"GTH 1",NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Prés salés Atlantiques ",NA,NA,"A6-2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ","Posidonia oceanica",NA,"Récif barrière, herbier tigré, atoll ",NA,NA,"III.5.1.a. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs",NA,2713,NA,"1170",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat","particulier",NA," ",NA,NA,"Récifs à Sabellaria alveolata - Hermelles",NA,NA,"A2-3 ","1170-4",NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Récifs à Sabellaria spinulosa - Hermelles",NA,NA,"C2-2.1 ",NA,NA,"13","ATL",NA,"Ospar",NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ","Lophelia pertusa/Madrepora oculata reef. Cold-water coral reef",NA,"Récifs bathyaux de Madrepora et Lophelia",NA,2568,"E2-1.1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs de bivalves dans la zone intertidale atlantique (1170; 1140)",NA,NA,NA,NA,"MA227",NA,"ATL",NA,NA,NA,NA,"GTH 3",NA,NA,NA,NA
+"habitat","particulier",NA," ",NA,NA,"Récifs de Lophelia pertusa",NA,NA,"E2-1",NA,NA,"4","ATL",NA,"Ospar",NA,NA,NA,"Hab Profonds","EMV",NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs de Lophelia pertusa du bathyal inférieur méditerranéen (1170)",NA,NA,NA,NA,"MF1511",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs de Lophelia pertusa du bathyal supérieur méditerranéen (1170)",NA,NA,NA,NA,"ME1511",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs de Madrepora oculata du bathyal inférieur méditerranéen (1170)",NA,NA,NA,NA,"MF1512",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat","substrat_dur","prioritaire"," ",NA,NA,"Récifs de Madrepora oculata du bathyal supérieur méditerranéen (1170) (compris entre -200 et -600 m environ)",NA,NA,NA,NA,"ME1512",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,"EMV",NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Récifs de Madrepora oculata et Lophelia pertusa du bathyal inférieur méditerranéen (1170)",NA,NA,NA,NA,"MF1513",NA,"MED",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat","particulier","prioritaire"," ",NA,"V.3.1.d. - ""Faciès"" des coraux profonds","Récifs de Madrepora oculata et Lophelia pertusa du bathyal supérieur méditerranéen (1170)",NA,NA,"V.3.1.d.",NA,"ME1513",NA,"MED",NA,NA,NA,NA,"GTH 5","Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Récifs ou massifs de scléractiniaires récifaux ",NA,NA,"E2-1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Replats boueux ou sableux exondés à marée basse",NA,2710,NA,"1140",NA,NA,"ATL; MED",NA,NA,"DHFF",NA,NA,NA,NA,"APHN","Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat",NA,NA," ",NA,NA,"Retenues d'eau sur sédiments ",NA,NA,"A4-1.2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"rhodolithes sur SGBV ",NA,NA,"III.3.1.a.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"rhodolithes sur SGCF ",NA,NA,"III.3.2.b. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"roche du large (RL) ",NA,NA,"IV.3.5. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"roche médiolittorale inférieure (RMI) ",NA,NA,"II.4.2. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"roche médiolittorale supérieure (RMS) ",NA,NA,"II.4.1.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"roches bathyales ",NA,NA,"V.3.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs circalittoraux",NA,NA,"C1 et D1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs circalittoraux à gorgones et Roses de mer",NA,NA,"C1-1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs du bathyal ",NA,NA,"E1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs infralittoraux à dominance animale ",NA,NA,"B1-6 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs médiolittoraux à dominance algale ",NA,NA,"A1-2",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Roches et blocs médiolittoraux à dominance animale",NA,NA,"A1-3 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables +/- envasés intertidaux ",NA,NA,"A5-2345 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables des hauts de plage à Talitres ",NA,NA,"A5-1",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables détritiques bathyaux à Gryphus vitreus (SDB) ",NA,NA,"V.2.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables et graviers sous influence des courants de fond (SGCF) ",NA,NA,"III.3.2. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables fins à moyens sublittoraux mobiles ",NA,NA,"B5-1, B5-4 et C5-1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables fins bien calibrés (SFBC) ",NA,NA,"III.2.2. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables fins de haut niveau (SFHN) ",NA,NA,"III.2.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables fins propres ou envasés sublittoraux ",NA,NA,"B5-2, B5-3 et B5-3 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables grossiers et fins graviers brassés par les vagues (SGBV) ",NA,NA,"III.3.1.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables grossiers et graviers sublittoraux ",NA,NA,"C3-1.2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sables intertidaux mobiles ",NA,NA,"A5-2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables médiolittoraux (SM) ",NA,NA,"II.2.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables vaseux et vases des lagunes et estuaires (SVLE) ",NA,NA,"II.1.1.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"sables vaseux superficiels de mode calme (SVMC) ",NA,NA,"III.2.3. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Secteurs de concentration et de migration des poissons amphihalins",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Sédiment grossier intertidal atlantique (1130; 1160)",NA,NA,NA,NA,"MA32",NA,"ATL",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Sédiment grossier intertidal méditerranéen (1160; 1130)",NA,NA,NA,NA,"MA35",NA,"MED",NA,NA,NA,NA,"GTH 7",NA,NA,NA,NA
+"habitat","substrat_meuble",NA," ",NA,NA,"Sédiments bathyaux à faible couverture macrobiotique",NA,26521,"E3-7",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"Non EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Sédiments grossiers propres intertidaux ",NA,NA,"A3-2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sédiments hétérogènes +/- envasés sublittoraux ",NA,NA,"B4 et C4 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sédiments hétérogènes envasés intertidaux ",NA,NA,"A4 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Sédiments meubles de l'abyssal ",NA,NA,"ND",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Site d’hivernage pour les oiseaux d'eau",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Structures géomorphologiques particulières ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Habitats benthiques et structures géomorphologiques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Structures hydrographiques particulières ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Cond. Hydro, hab pélagiq et réseaux trophiq",NA,NA,NA
+"habitat","particulier","prioritaire"," ",NA,NA,"Structures sous-marines causées par des émissions de gaz",NA,NA,"D1-6","1180",NA,NA,"ATL",NA,NA,"DHFF",NA,NA,"Structure géomorphologique",NA,NA,"Arrêté du 8 août 2016 modifiant l'arrêté du 16 novembre 2001 relatif à la liste des types d'habitats naturels et des espèces de faune et de flore sauvages qui peuvent justifier la désignation de zones spéciales de conservation au titre du réseau écologique européen Natura 2000"
+"habitat",NA,NA," ",NA,NA,"Substrats meubles du bathyal ",NA,NA,"E3 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,"prioritaire"," ",NA,NA,"Tapis de biocénoses animales sur roche circalittorale atlantique (1170)",NA,NA,NA,NA,"MC121",NA,"ATL",NA,NA,NA,NA,"GTH 5",NA,NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Thanatocenoses bathyales",NA,28555,"E1-7","1170",NA,NA,"ATL",NA,NA,NA,NA,NA,NA,"Non EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Tombants ",NA,NA,"B1-7 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Rocheux",NA,NA,NA
+"habitat","particulier",NA," ",NA,"II.4.2.a. - Association (encorbellement) à Lithophyllum byssoides (Syn. Lithophyllum lichenoides)","Trottoir à Lithophyllum",NA,NA,"II.4.2.a. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Vase à Crinoïdes ",NA,NA,"V.1.1.f. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat","particulier",NA," ",NA,"V.1.1.c. - Faciès de vase molle à Funiculina quadrangularis et Aporrhais serresianus, V.1.1.d. - Faciès de la vase compacte à Isidella elongata, V.1.1.f. - Faciès à Leptometra phalangium","Vase bathyales à pennatules, à gorgonnes et à crinoïdes",NA,NA,"V.1.1.c., V.1.1.d., V.1.1.f.",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds","EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Vase compacte à Isidella elongata ",NA,NA,"V.1.1.d. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Vase molle à Pennatule (inclus les Funniculina quadrangularis ?)",NA,NA,"V.1.1.c. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"vases bathyales ",NA,NA,"V.1.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Profonds",NA,"APHN",NA
+"habitat",NA,NA,NA,"Maxmuelleria lankesteri",NA,"Vases circalittorales côtières à mégafaune fouisseuse et Maxmuelleria lankesteri",NA,13658,NA,NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,NA,"APHN",NA
+"habitat",NA,NA,NA,NA,NA,"Vases circalittorales côtières à pennatulaires et langoustines",NA,7156,NA,NA,NA,NA,"ATL",NA,NA,NA,NA,NA,NA,NA,"APHN",NA
+"habitat",NA,NA," ",NA,NA,"Vases intertidales ",NA,NA,"A6-1 et A6-2 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Vases sublittorales ",NA,NA,"B6 et C6 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"vases terrigènes côtières (VTC) ",NA,NA,"IV.1.1. ",NA,NA,NA,"MED",NA,NA,NA,NA,NA,"Hab Sédimentaires",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Vasières intertidales",NA,NA,NA,"1170-9",NA,"9",NA,NA,"Ospar",NA,NA,NA,NA,NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Végétation pionnières à salicornes ",NA,NA,"A6-3.2.1 ",NA,NA,NA,"ATL",NA,NA,NA,NA,NA,"Hab Biogéniques",NA,NA,NA
+"habitat","substrat_dur",NA," ",NA,NA,"Viminella flagellum",NA,NA,NA,NA,NA,NA,"MED",NA,NA,NA,NA,NA,NA,"EMV",NA,NA
+"habitat",NA,NA," ",NA,NA,"Zone d’interface terre-mer et panache fluviaux ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Cond. Hydro, hab pélagiq et réseaux trophiq",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Zones de densité maximale de marsouin commun",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Zones de densité maximale et zones fonctionnelles identifiées pour les oiseaux marins en période internuptiale",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Zones fonctionnelles halieutiques - Frayères",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA
+"habitat",NA,NA," ",NA,NA,"Zones fonctionnelles halieutiques - Nourriceries",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"Zones fonctionnelles de dimension ""restreinte"" pour les espèces marines",NA,NA,NA

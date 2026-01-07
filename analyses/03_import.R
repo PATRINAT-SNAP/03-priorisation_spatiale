@@ -42,6 +42,7 @@ taxref <- here("data", "raw-data", "TAXREF_v17_2024", "TAXREFv17.txt") %>%
   fread() %>% 
   select(LB_NOM, CD_NOM, CD_REF, CLASSE) %>% 
   filter(!duplicated(.))
+# /!\ Télécharger la version TAXREF_v17_2024 et charger le TAXREFv17.txt /!\
 
 # Valeurs p
 
