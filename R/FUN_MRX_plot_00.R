@@ -1,6 +1,6 @@
 MRX_plot_00 <- function(datum) {
   
-  TRNS_plot() + 
+  TRNS_plot(datum = datum) + 
     
     # Nombre d'enjeux par mailles
     #############################
@@ -8,12 +8,13 @@ MRX_plot_00 <- function(datum) {
   geom_stars(
     data     = datum, 
     na.rm    = F, 
-    aes(fill = CBG)
+    aes(fill = CBG), 
+    col      = NA
   ) + 
     scale_fill_gradient2(
-      low       = "skyblue",
-      mid       = "purple", 
-      high      = "red", 
+      low       = "white",
+      mid       = "lightblue",
+      high      = "purple", 
       midpoint  = max(i$CBG, na.rm = T)/2,
       na.value  = "transparent",
       guide     = guide_colorbar(
@@ -36,7 +37,7 @@ MRX_plot_00 <- function(datum) {
     #################
   
   geom_sf(
-    data = zm_prj[[prj]], # zee[[FAC]] avant
+    data = em_prj[[prj]], # zee[[FAC]] avant
     fill = NA,
     aes(col = factor(FID)),
     lwd = 0.2
@@ -56,8 +57,8 @@ MRX_plot_00 <- function(datum) {
             size   = font_size_leg_1
           )
         ),
-        order = 3,
-        override.aes = element_rect(fill = "white", color = "black")
+        order = 3
+        # override.aes = element_rect(fill = "white", color = "black")
       )
     ) +
     

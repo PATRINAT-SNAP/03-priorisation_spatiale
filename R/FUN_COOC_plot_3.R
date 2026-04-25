@@ -1,5 +1,5 @@
-COOC_plot_3 <- function(datum, zpf_filtered) {
-  TRNS_plot() + 
+COOC_plot_3 <- function(datum) { #, zpf_filtered) {
+  TRNS_plot(datum = datum) + 
     
     # Nombre d'enjeux par mailles
     #############################
@@ -7,10 +7,11 @@ COOC_plot_3 <- function(datum, zpf_filtered) {
   geom_stars(
     data     = datum, 
     na.rm    = F, 
-    aes(fill = factor(.data[[names(datum)]]))
+    aes(fill = factor(.data[[names(datum)]])), 
+    col      = NA
   ) + 
     scale_fill_manual(
-      values   = colorRampPalette(c("lightblue", "yellow", "red"))(
+      values   = colorRampPalette(c("lightblue", "yellow", "orange"))(
         max(datum$cooccurrence, na.rm = T) + 1
       ),
       na.value = "transparent",
@@ -28,43 +29,42 @@ COOC_plot_3 <- function(datum, zpf_filtered) {
     # Réseau ZPF
     ############
   
-  new_scale_color() +
-    
-    geom_sf(
-      data  = zpf_filtered[[FAC]][["effectives"]] |> st_transform(4326), 
-      aes(col = "darkgreen"), 
-      alpha = .5,
-      linewidth  = 1
-    ) + 
-    scale_color_manual(
-      values = "darkgreen", 
-      labels = "ZPF effectives", 
-      guide  = guide_legend(
-        title = NULL,
-        theme = theme(
-          text = element_text(family = "Arial", size = font_size)
-        )
-      )
-    ) +
-    new_scale_color() +
-    
-    geom_sf(
-      data  = zpf_filtered[[FAC]][["potentielles"]] |> st_transform(4326), 
-      aes(col = "green"), 
-      alpha = .5,
-      linewidth  = 1
-    ) + 
-    scale_color_manual(
-      values = "green", 
-      labels = "ZPF potentielles", 
-      guide  = guide_legend(
-        title = NULL,
-        theme = theme(
-          text = element_text(family = "Arial", size = font_size)
-        )
-      )
-    ) +
-    new_scale_color() + 
+  # new_scale_color() +
+  #   
+  #   geom_sf(
+  #     data  = zpf_filtered[[FAC]][["effectives"]] |> st_transform(4326), 
+  #     aes(col = "darkgreen"), 
+  #     alpha = .5,
+  #     linewidth  = 1
+  #   ) + 
+  #   scale_color_manual(
+  #     values = "darkgreen", 
+  #     labels = "ZPF effectives", 
+  #     guide  = guide_legend(
+  #       title = NULL,
+  #       theme = theme(
+  #         text = element_text(family = "Arial", size = font_size)
+  #       )
+  #     )
+  #   ) +
+  #   new_scale_color() +
+  #   
+  #   geom_sf(
+  #     data  = zpf_filtered[[FAC]][["potentielles"]] |> st_transform(4326), 
+  #     aes(col = "green"), 
+  #     alpha = .5,
+  #     linewidth  = 1
+  #   ) + 
+  #   scale_color_manual(
+  #     values = "green", 
+  #     labels = "ZPF potentielles", 
+  #     guide  = guide_legend(
+  #       title = NULL,
+  #       theme = theme(
+  #         text = element_text(family = "Arial", size = font_size)
+  #       )
+  #     )
+  #   ) +
     
     # Continents
     ############
@@ -76,7 +76,7 @@ COOC_plot_3 <- function(datum, zpf_filtered) {
     #################
   
   geom_sf(
-    data = zm_prj[[prj]], # zee[[FAC]] avant
+    data = em_prj[[prj]], # zee[[FAC]] avant
     fill = NA,
     aes(col = factor(FID)),
     lwd = 0.2
@@ -96,8 +96,8 @@ COOC_plot_3 <- function(datum, zpf_filtered) {
             size   = font_size_leg_1
           )
         ),
-        order = 3,
-        override.aes = element_rect(fill = "white", color = "black")
+        order = 3
+        # override.aes = element_rect(fill = "white", color = "black")
       )
     ) +
     
@@ -187,7 +187,7 @@ COOC_plot_3 <- function(datum, zpf_filtered) {
         "(CBG = 100 dans notre cas).\n"
       ) |> 
         paste(
-          "La méthodologie conduisant à cette carte (voir Maniel et al., 2025)", 
+          "La méthodologie conduisant à cette carte (voir de Bettignies et al., 2026)", 
           "est complémentaire aux propositions de points chauds d'enjeux", 
           "identifiées par les gestionnaires.\n"
         ) |> 

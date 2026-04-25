@@ -1,13 +1,14 @@
 RSP_plot_02 <- function(datum) {
   
-  TRNS_plot() + 
+  TRNS_plot(datum = datum) + 
     
     # Nombre d'enjeux par mailles
     #############################
   
   geom_stars(
     data  = datum, 
-    na.rm = F
+    na.rm = F, 
+    col = NA
   ) +
     scale_fill_viridis_c(
       option       = optn_viridis, 
@@ -35,8 +36,9 @@ RSP_plot_02 <- function(datum) {
     # Zones maritimes
     #################
   
+  new_scale_color() +
   geom_sf(
-    data = zm_prj[[prj]], # zee[[FAC]] avant
+    data = em_prj[[prj]], # zee[[FAC]] avant
     fill = NA,
     aes(col = factor(FID)),
     lwd = 0.2
@@ -48,7 +50,7 @@ RSP_plot_02 <- function(datum) {
         title = "Limites maritimes",
         theme = theme(
           legend.title      = ggtext::element_markdown(
-            family = "Arial", 
+            family = "Arial",
             size   = font_size_leg_1
           ),
           legend.text       = ggtext::element_markdown(
@@ -56,8 +58,8 @@ RSP_plot_02 <- function(datum) {
             size   = font_size_leg_1
           )
         ),
-        order = 3,
-        override.aes = element_rect(fill = "white", color = "black")
+        order = 3
+        # override.aes = element_rect(fill = "white", color = "black")
       )
     ) +
     

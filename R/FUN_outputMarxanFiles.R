@@ -1,5 +1,10 @@
 outputMarxanFiles <- function(
-    spatial_raster, path_inout, path_dout, ENJ, progress = F
+    spatial_raster, 
+    path_inout, 
+    path_dout, 
+    ENJ, 
+    prop_forts_enjeux = 5/100, 
+    progress               = F
 ) {
 
   mesh <- as.data.table(spatial_raster, cells = T, xy = T, na.rm = F)
@@ -70,20 +75,33 @@ outputMarxanFiles <- function(
     select(-cell) %>%
     rast(crs = crs(spatial_raster), ext = ext(spatial_raster))
   
+  # d0 <- as.data.table(sro, xy = T, cell = T)
+  # d1 <- d0 |> filter(CBG >= 90)
+  # d1 <- d1[order(d1$mobiles, d1$CBG, decreasing = T), ]
+  # d1$forts_enjeux <- rep(TRUE, ceiling(length(d1[[ENJ]]) * prop_forts_enjeux)) |> 
+  #   c(rep(FALSE, nrow(d1) - ceiling(length(d1[[ENJ]]) * prop_forts_enjeux)))
+  # cells_fe <- d1$cell[d1$forts_enjeux]
+  # d0$forts_enjeux <- ifelse(d0$cell %in% cells_fe, 1, 0)
+  # sro <- rast(d0 |> select(-cell), crs = crs(sro), ext = ext(sro))
+  
   d <- as.data.table(sro, xy = T, cell = T)
   d <- d[order(d[[ENJ]], decreasing = T), ]
-  d$forts_enjeux <- rep(TRUE, ceiling(length(d[[ENJ]])*2/100)) |> 
-    c(rep(FALSE, nrow(d) - ceiling(length(d[[ENJ]])*2/100)))
-  d$forts_enjeux <- (d$forts_enjeux) & (d$CBG == max(d$CBG))
+  d$forts_enjeux <- rep(TRUE, ceiling(length(d[[ENJ]]) * prop_forts_enjeux)) |>
+    c(rep(FALSE, nrow(d) - ceiling(length(d[[ENJ]]) * prop_forts_enjeux)))
+  # d$forts_enjeux <- (d$forts_enjeux) & (d$CBG == max(d$CBG))
+  # d$forts_enjeux <- (d$forts_enjeux) & (d$CBG >= 75)
+  # d$forts_enjeux <- (d$forts_enjeux) & (d$CBG >= quantile(d$CBG, .75))
+  qt75 <- quantile(d$CBG[d$CBG != 0], .75)
+  d$forts_enjeux <- (d$forts_enjeux) & (d$CBG >= qt75)
   d <- d[order(d$cell), ]
   d$forts_enjeux <- ifelse(d$forts_enjeux, 1, 0)
   sro <- rast(d |> select(-cell), crs = crs(sro), ext = ext(sro))
   
   # sauvegarde ----
-  file_name <- tfn("marxan", "sorties", ext = "csv")
+  file_name <- tfn("marxan", "sorties", as.numeric(qt75), ext = "csv")
   write.csv(mesh, here(path_dout, file_name), row.names = F)
   
-  file_name <- tfn("marxan", "sorties", ext = "tif")
+  file_name <- tfn("marxan", "sorties", as.numeric(qt75), ext = "tif")
   writeRaster(sro, here(path_dout, file_name), overwrite = T)
 
   return(sro)

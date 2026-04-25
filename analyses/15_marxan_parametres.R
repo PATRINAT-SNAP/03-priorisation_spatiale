@@ -5,6 +5,15 @@ titre_legende <- switch(
   habitats = "Enjeux « Habitats »"
 )
 
+# Carroyage projeté ou non ----
+rp <- if(prj == "wgs84") {
+  rast(carroyage_3nm[[FAC]])
+} else {
+  carroyage_3nm[[FAC]] |> 
+    terra::project("epsg:2154") |> 
+    rast() 
+}
+
 # Sous-ensemble de données ----
 ###############################
 
@@ -12,12 +21,14 @@ sp_datum <- Sapply(
   ENJ, \(enj) Reduce(c, ce[[FAC]][[grep(enj, names(ce[[FAC]]))]])
 )
 
+sp_datum <- Sapply(sp_datum, \(x) subset(x, sort(names(x))))
+
 sp_datum <- if(!is.na(ZPR)) {
   
   Sapply(
     ENJ, \(enj) {
       # enj <- "mobiles"
-      sr <- sp_datum[[ENJ]] |> project("epsg:2154", method = "near")
+      sr <- sp_datum[[ENJ]] |> project(rp, method = "near")
       sv <- vect(ZPR)
       mask(sr, sv)
     })
@@ -28,8 +39,7 @@ sp_datum <- if(!is.na(ZPR)) {
 sp_names <- Sapply(sp_datum, names)
 
 # Richesse spécifique
-he <- hotspots_enj[[FAC]][ENJ] |> 
-  project("epsg:2154", method = "near")
+he <- hotspots_enj[[FAC]][ENJ] |> project(rp, method = "near")
 he <- if (!is.na(ZPR)) mask(he, vect(ZPR)) else he
 
 # Choix des quantité d'unités de conservation à préserver ----
@@ -65,10 +75,10 @@ spf <- 1000
 
 # Choix des coûts de mailles à partir
 
-spatRast_cost_list <- list(
-  rect_ciem = fish[[FAC]]$rect_ciem_mo_eur_2122,
-  sacrois   = fish[[FAC]]$sacrois_mo_eur_2122
-)
+# spatRast_cost_list <- list(
+#   rect_ciem = fish[[FAC]]$rect_ciem_mo_eur_2122,
+#   sacrois   = fish[[FAC]]$sacrois_mo_eur_2122
+# )
 
 # - De rien, modèle "nul"
 spatRast_cost_list <- NULL

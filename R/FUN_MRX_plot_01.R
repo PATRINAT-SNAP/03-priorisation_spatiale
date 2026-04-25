@@ -6,14 +6,15 @@ MRX_plot_01 <- function() {
     #############################
   
   geom_stars(
-    data     = i_prj[[prj]][zm_prj[[prj]]], 
+    data     = i_prj[[prj]][em_prj[[prj]]], 
     na.rm    = F, 
-    aes(fill = CBG)
+    aes(fill = CBG), 
+    col      = NA
   ) + 
     scale_fill_gradient2(
       low       = "skyblue",
-      mid       = "purple", 
-      high      = "red", 
+      mid       = "blue", 
+      high      = "purple",
       midpoint  = max(i$CBG, na.rm = T)/2,
       na.value  = "transparent",
       guide     = guide_colorbar(
@@ -36,7 +37,7 @@ MRX_plot_01 <- function() {
     #################
   
   geom_sf(
-    data = zm_prj[[prj]], # zee[[FAC]] avant
+    data = em_prj[[prj]], # zee[[FAC]] avant
     fill = NA,
     aes(col = factor(FID)),
     lwd = 0.2
@@ -56,8 +57,8 @@ MRX_plot_01 <- function() {
             size   = font_size_leg_1
           )
         ),
-        order = 3,
-        override.aes = element_rect(fill = "white", color = "black")
+        order = 3
+        # override.aes = element_rect(fill = "white", color = "black")
       )
     ) +
     

@@ -1,5 +1,5 @@
 font_size <- 15
-Colgrad <- c("skyblue","purple","red")
+Colgrad <- c("white","lightblue", "purple")
 my_colrs <- colorRampPalette(
   Colgrad
 )(
@@ -31,37 +31,40 @@ max_cbg <- max(all_cbg, na.rm = T)
 # axis(1, tick =F)
 
 
-o <- cut(
-  all_cbg, 
-  breaks = seq(0, max_cbg, max_cbg/20),
-  labels = seq(0, max_cbg, max_cbg/20)[-1],
-  include.lowest = F
-) |> table()
-O <- length(all_cbg == 0)
+s <- seq(0, max_cbg, max_cbg/20)
+
+o     <- cut(all_cbg, breaks = s, labels = s[-1], include.lowest = F) |> 
+  table()
+n_max <- o[which(o %in% max(o))] |> as.numeric()
+
+O <- table(all_cbg == 0)[c("TRUE")]
 names(O) <- 0
+
 o <- c(O, o)
+
 v <- rep("", length(o))
 v[1] <- o[1]
 v[length(v)] <- o[length(o)]
+
 o <- tibble(
   value = names(o) |> as.numeric(), 
   count = as.numeric(o),
   label = v
 )
-n_max <- o$count[length(o$count)]
-n_10  <- 10 ** floor(log(n_max)/log(10))
-o$count[1] <- ifelse(
-  o$count[1] > 2 * n_max, round(2 * n_max / n_10, 0) * n_10, o$count[1]
-)
 
+# n_10  <- 10 ** floor(log(n_max)/log(10))
+# o$count[1] <- ifelse(
+#   o$count[1] > 2 * n_max, round(2 * n_max / n_10, 0) * n_10, o$count[1]
+# )
+o$count[1] <- ifelse(o$count[1] > n_max, n_max, o$count[1])
 
 p_hist <- ggplot(data = o, aes(x = value, y = count)) + 
-  geom_col(aes(fill = value), width = 5, col = NA) + 
-  geom_text(aes(label = label), vjust = 1.75, size = 4, family = "Arial") + 
+  geom_col(aes(fill = value), width = 5, col = "black") + 
+  geom_text(aes(label = label), vjust = - .5, size = 4, family = "Arial") + 
   scale_fill_gradient2(
-    low       = "skyblue",
-    mid       = "purple", 
-    high      = "red", 
+    low       = "white",
+    mid       = "lightblue",
+    high      = "purple",
     midpoint  = max(all_cbg, na.rm = T)/2,
     na.value  = "transparent",
     guide     = guide_colorbar(
@@ -73,7 +76,7 @@ p_hist <- ggplot(data = o, aes(x = value, y = count)) +
       )
     )
   ) + 
-  xlab("Contribution par maille (CBG)") + 
+  xlab("Contribution par mailleb (CBG)") + 
   ylab("Fréquence") + 
   scale_x_continuous(expand = c(0.01, 0)) + 
   scale_y_continuous(expand = c(0, 0)) +
@@ -84,9 +87,9 @@ p_hist <- ggplot(data = o, aes(x = value, y = count)) +
     axis.line.y         = element_line(),
     axis.ticks.x        = element_blank(),
     axis.text.x         = element_text(vjust = -1),
-    axis.title.x        = element_text(vjust = -1),
+    axis.title.x        = element_text(vjust = -.25),
     axis.text.y         = element_text(hjust = 1),
-    axis.title.y        = element_text(vjust = 2.5),
+    axis.title.y        = element_text(vjust = 1.5),
     axis.ticks.length.y = unit(0.3, "in"),
     legend.position     = "none", 
     plot.background     = element_rect(colour = "black")

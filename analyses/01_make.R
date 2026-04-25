@@ -29,7 +29,7 @@ source(here("analyses", "09_hotspots.R"))
 # source(here("analyses", "10_valeurs_peches_cerema.R"))
 
 # Traitement
-source(here("analyses", "22_cartes_quantiles.R"))
+# source(here("analyses", "22_cartes_quantiles.R"))
 # à modifier : génération des deux projections manquante pour les vecteurs
 # des réseaux d'aires marines protégées
 

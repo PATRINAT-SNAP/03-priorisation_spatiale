@@ -1,34 +1,25 @@
 # Agrégation résultats priorisation spatiale ----
 #################################################
 
+DMARX <- "2026-04-07_marxan"
+
 Sapply(
-  c("ATL", "MED"), 
+  # c("ATL", "MED"),
+  c("ATL"),
   \(FAC) {
     
     # FAC <- "ATL"
     # FAC <- "MED"
     
-    assign(x = "FAC", value = FAC, envir = env_ps)
+    source(here("analyses", "11_import_visualisation.R"))
     
-    source(
-      here("analyses", "11_import_visualisation.R"), 
-      local = env_ps
-    )
-    
-    pmarx <- here("data", "derived-data", "marxan", FAC)
+    pmarx <- here("data", "derived-data", DMARX, FAC)
     
     Sapply(
       list.files(pmarx), 
       \(DOS) {
         
-        # DOS <- "zone-amp_cost-na_targ-var0.2_reps-100_proj-lam93"
-        # DOS <- "zone-amp_cost-na_targ-var0.2_reps-100_proj-wgs84"
-        # DOS <- "zone-amp_cost-na_targ-var0.3_reps-100_proj-lam93"
-        # DOS <- "zone-amp_cost-na_targ-var0.3_reps-100_proj-wgs84"
-        # DOS <- "zone-zee_cost-na_targ-var0.2_reps-100_proj-lam93"
-        # DOS <- "zone-zee_cost-na_targ-var0.2_reps-100_proj-wgs84"
-        # DOS <- "zone-zee_cost-na_targ-var0.3_reps-100_proj-lam93"
-        # DOS <- "zone-zee_cost-na_targ-var0.3_reps-100_proj-wgs84"
+        # DOS <- "zone-zee_cost-na_targ-var0.5_prop-5p100_reps-100_proj-lam93"
         
         list_variables <- str_split(DOS, "_") |> 
           unlist() |> 
@@ -45,15 +36,15 @@ Sapply(
         tpu    <- ifelse(
           targbl, as.numeric(substr(TARGET, 4, nchar(TARGET))), NA
         )
-        REPS   <- list_variables[[4]]
+        REPS   <- list_variables[[length(list_variables) - 1]]
         PRJ    <- switch(
-          list_variables[[5]], 
+          list_variables[[length(list_variables)]], 
           wgs84 = "EPSG:4326", 
           lam93 = "EPSG:2154"
         )
-        prj <- list_variables[[5]]
+        prj <- list_variables[[length(list_variables)]]
         
-        assign(x = "prj", value = prj, envir = env_ps)
+        # assign(x = "prj", value = prj, envir = env_ps)
         
         titre_legende <- paste0(
           "Tous Enjeux" |> paste0("\n"),
@@ -75,7 +66,7 @@ Sapply(
         ]
         
         u <- Sapply(
-            
+          
           folders_to_iterate, 
           
           \(path) {
@@ -117,10 +108,10 @@ Sapply(
           lam93 = st_transform(s2, 2154)
         )
         
-        datum <- s2_prj[[prj]][zm_prj[[prj]]]
+        datum <- s2_prj[[prj]][em_prj[[prj]]]
         
         
-        assign(x = "titre_legende", value = titre_legende, envir = env_ps)
+        # assign(x = "titre_legende", value = titre_legende, envir = env_ps)
         
         # Graphique
         ###########
@@ -128,16 +119,130 @@ Sapply(
         # ZPF
         #####
         
-        w <- zpf_filtered[[FAC]][["effectives"]] |> st_transform(4326)
-        w$zpf_number <- row.names(w)
+        # w <- zpf_filtered[[FAC]][["effectives"]] |> st_transform(4326)
+        # w$zpf_number <- row.names(w)
+        # 
+        # v <- zpf_filtered[[FAC]][["potentielles"]] |> st_transform(4326)
+        # v$zpf_number <- row.names(v)
         
-        v <- zpf_filtered[[FAC]][["potentielles"]] |> st_transform(4326)
-        v$zpf_number <- row.names(v)
+        # plot_int <- COOC_plot_3(datum, zpf_filtered)
+        plot_int <- COOC_plot_3(datum)
+        plot_zpf <- plot_int + 
+          
+          # ZPF Étudiées ----
+        geom_sf(
+          data = zpf[[FAC]]$ETUDE, 
+          col  = "black", 
+          fill = NA, 
+          size = 1.1
+        ) +
+          new_scale_color() + 
+          geom_sf(
+            data    = zpf[[FAC]]$ETUDE, 
+            aes(col = "beige"), 
+            fill    = NA
+          ) +
+          scale_color_manual(
+            values   = "beige", 
+            labels   = "Réseau de ZPF\nÉtudiées", 
+            guide    = guide_legend(
+              title  = NULL,
+              theme  = theme(
+                legend.text = element_text(family = "Arial", size = 15)
+              ), 
+              order  = 5
+            )
+          ) + 
+          # ZPF Horizon UNOC ----
+        geom_sf(
+          data = zpf[[FAC]]$HORIZON, 
+          col  = "black", 
+          fill = NA, 
+          size = 1.1
+        ) +
+          new_scale_color() + 
+          geom_sf(
+            data    = zpf[[FAC]]$HORIZON, 
+            aes(col = "lightgreen"), 
+            fill    = NA
+          ) +
+          scale_color_manual(
+            values   = "lightgreen", 
+            labels   = "Réseau de ZPF\nUNOC 2026", 
+            guide    = guide_legend(
+              title  = NULL,
+              theme  = theme(
+                legend.text = element_text(family = "Arial", size = 15)
+              ), 
+              order  = 6
+            )
+          ) +
+          # ZPF Reconnues ----
+        new_scale_color() + 
+          geom_sf(
+            data    = zpf[[FAC]]$RECONNUE, 
+            aes(col = "darkgreen"), 
+            fill    = NA
+          ) +
+          scale_color_manual(
+            values   = "darkgreen", 
+            labels   = "Réseau de ZPF\nExistantes", 
+            guide    = guide_legend(
+              title  = NULL,
+              theme  = theme(
+                legend.text = element_text(family = "Arial", size = 15)
+              ), 
+              order  = 7
+            )
+          )
         
-        plot_int <- COOC_plot_3(datum, zpf_filtered)
+        plot_amp <- plot_int +
+          new_scale_color() +
+          geom_sf(
+            data = amp[[FAC]],
+            aes(col = "darkblue"),
+            fill = NA,
+            linewidth = .5
+          ) +
+          scale_color_manual(
+            values = "darkblue",
+            labels = "Réseau des AMP",
+            guide  = guide_legend(
+              title = NULL,
+              theme(legend.text = element_text(family = "Arial", size = font_size))
+            )
+          ) +
+          new_scale_color() +
+          {
+            if (FAC == "MED") geom_sf(
+              data = pelagos_no_hole[[prj]], 
+              aes(col = "black"), 
+              fill = NA, 
+              size = .5
+            )
+          } +
+          {
+            if (FAC == "MED") scale_color_manual(
+              values   = "black", 
+              labels   = "Sanctuaire Pelagos", 
+              guide    = guide_legend(
+                title  = NULL,
+                theme  = theme(
+                  legend.text = element_text(family = "Arial", size = 15)
+                ), 
+                order  = 9
+              )
+            )
+          }
+        
+        sorties <- list(
+          COO = plot_int, 
+          AMP = plot_amp, 
+          ZPF = plot_zpf
+        )
         
         # Sauvegarde ----
-        path <- here("data", "derived-data", "marxan", FAC, DOS, "cooccurrence")
+        path <- here("data", "derived-data", DMARX, FAC, DOS, "cooccurrence")
         makeMyDir(path)
         
         # Raster
@@ -146,16 +251,24 @@ Sapply(
         writeRaster(sr, here(path, file_name), overwrite = T)
         
         # Figure png
-        file_name <- tfn(tolower(FAC), "cooccurrence", DOS, ext = "png")
-        
-        ggexport(
-          plot_int,
-          filename = here(path, file_name),
-          width  = 2550,
-          height = ifelse(FAC == "ATL", 2000, 1435),
-          res    = 150
+        Sapply(
+          names(sorties), 
+          \(np) {
+            
+            p <- sorties[[np]]
+            
+            file_name <- tfn(tolower(FAC), "cooccurrence", np, DOS, ext = "png")
+            
+            ggexport(
+              p,
+              filename = here(path, file_name),
+              width  = 2550,
+              height = ifelse(FAC == "ATL", 2000, 1435),
+              res    = 150
+            )
+            
+          }
         )
-        
         
       })
     

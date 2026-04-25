@@ -71,7 +71,11 @@ font_size_leg_2 <- 13
 #   here("analyses", "25_dissolution_zones_protection_forte.R"),
 #   local = ifelse(env_bl, env_ps, FALSE)
 # )
-source(
-  here("analyses", "31_dissolution_zpf_filtered.R"),
-  local = env_bl
-)
+# source(
+#   here("analyses", "31_dissolution_zpf_filtered.R"),
+#   local = env_bl
+# )
+
+# zpf_dissolved <- Sapply(zpf, summarise)
+
+zpf <- readRDS(here("data", "raw-data", "shp", "34_zpf_unoc_dissolved.rds"))

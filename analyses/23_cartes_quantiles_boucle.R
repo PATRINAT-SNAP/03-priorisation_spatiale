@@ -45,7 +45,8 @@ Sapply(
             
             
             Sapply(
-              c("mobiles", "sessiles", "habitats"),
+              # c("mobiles", "sessiles", "habitats"),
+              c("mobiles", "habitats"),
               \(ENJ) {
                 
                 # Sous-échantillon d'enjeux ----
@@ -61,7 +62,7 @@ Sapply(
                 
                 
                 source(
-                  here("analyses", "24_cartes_quantiles_function.R"),
+                  here("analysers", "24_cartes_quantiles_function.R"),
                   local = env_ps
                 )
                 

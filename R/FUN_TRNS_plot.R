@@ -1,6 +1,11 @@
-TRNS_plot <- function() {
+TRNS_plot <- function(datum) {
   
-  yy <- st_point(c(1, 1)) |> st_sfc(crs = 4326) |> st_sf()
+  # yy <- st_point(c(NA, NA)) |> 
+  #   st_sfc(crs = prj) |> 
+  #   st_sf()
+  
+  yy <- datum[1, , ] |> st_as_sf()
+  yy <- yy[1, ] |> st_centroid() |> st_as_sfc() |> st_sf()
   
   ggplot() + 
     

@@ -1,7 +1,49 @@
+FAC <- "ATL"
+# FAC <- "MED"
 A <- amp[[FAC]] |> st_transform(4326)
 A$col <- "col"
 
+source(here("analyses", "11_import_visualisation.R"))
+
 zee_amp <- ggplot() + 
+  
+  {
+    if (FAC == "MED") geom_sf(
+      data = pelagos_no_hole[[prj]], 
+      aes(col = "orange", fill = "darkorange"), 
+      size = .5, 
+      alpha = .5
+    )
+  } +
+  {
+    if (FAC == "MED") scale_color_manual(
+      values   = "darkorange", 
+      labels   = "Sanctuaire Pelagos", 
+      guide    = guide_legend(
+        title  = NULL,
+        theme  = theme(
+          legend.text = element_text(family = "Arial", size = 15)
+        ), 
+        order  = 9
+      )
+    )
+  } +
+  {
+    if (FAC == "MED") scale_fill_manual(
+      values   = "orange", 
+      labels   = "Sanctuaire Pelagos", 
+      guide    = guide_legend(
+        title  = NULL,
+        theme  = theme(
+          legend.text = element_text(family = "Arial", size = 15)
+        ), 
+        order  = 9
+      )
+    )
+  } + 
+  
+  new_scale_color() +
+  new_scale_fill() +
   
   geom_sf(
     data  = A, 
@@ -42,7 +84,7 @@ geom_sf(data = facades_sf[[FAC]], col = NA, fill = "grey") +
   #################
 
 geom_sf(
-  data = zm_prj[[prj]], # zee[[FAC]] avant
+  data = em_prj[[prj]], # zee[[FAC]] avant
   fill = NA,
   aes(col = factor(FID)),
   lwd = 0.2
@@ -63,8 +105,8 @@ geom_sf(
           size   = font_size
         )
       ),
-      order = 3,
-      override.aes = element_rect(fill = "white", color = "black")
+      order = 3
+      # override.aes = element_rect(fill = "white", color = "black")
     )
   ) +
   

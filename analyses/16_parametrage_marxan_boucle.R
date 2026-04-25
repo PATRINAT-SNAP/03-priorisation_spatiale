@@ -6,7 +6,8 @@
 #####################
 
 Sapply(
-  c("ATL", "MED"),
+  # c("ATL", "MED"),
+  c("MED"),
   \(FAC){
     
     # Façade ----
@@ -24,14 +25,14 @@ Sapply(
     
     Sapply(
       # c("wgs84", "lam93"), 
-      c("wgs84"), 
+      c("lam93"), 
       \(prj) {
         
         assign(x = "prj", value = prj, envir = env_ps)
         
         Sapply(
           # c(NA, amp[[FAC]]), 
-          c(amp[[FAC]]), 
+          c(NA), 
           \(ZPR) {
             
             # Emprise ----
@@ -44,7 +45,8 @@ Sapply(
             assign(x = "ZPR", value = ZPR, envir = env_ps)
             
             Sapply(
-              c("mobiles", "sessiles", "habitats"),
+              # c("mobiles", "sessiles", "habitats"),
+              c("mobiles", "habitats"),
               \(ENJ) {
                 
                 # Sous-échantillon d'enjeux ----
@@ -59,10 +61,19 @@ Sapply(
                 assign(x = "ENJ", value = ENJ, envir = env_ps)
                 
                 Sapply(
-                  c(0.2, 0.3), 
+                  # c(0.2, 0.3),
+                  c(0.5),
                   \(tpu) {
                     
                     assign(x = "tpu", value = tpu, envir = env_ps)
+                    
+                    pour_forts_enjeux <- 5
+                    
+                    assign(
+                      x     = "pour_forts_enjeux", 
+                      value = pour_forts_enjeux, 
+                      envir = env_ps
+                    )
                     
                     source(
                       here("analyses", "15_marxan_parametres.R"), 
@@ -74,7 +85,8 @@ Sapply(
                       local = env_ps
                     )
                     source(
-                      here("analyses", "06_marxan_visualisation_quart.R"), 
+                      # here("analyses", "06_marxan_visualisation_quart.R"), 
+                      here("analyses", "35_marxan_visualisation.R"), 
                       local = env_ps
                     )
                     

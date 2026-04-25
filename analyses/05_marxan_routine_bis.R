@@ -20,24 +20,34 @@ sp_sr <- Sapply(sp_datum, \(r) terra::app(r, sum))
 # Traduction en nombre de cellules à intégrer dans la réserve finale
 target_tb <- Mapply(
   \(x, y, z) {
+    
     # x <- target[[ENJ]]
     # y <- target_prop[[ENJ]]
     # z <- sp_datum[[ENJ]]
+    
     if(!is.double(target)) {
+      
       target_tb <- Mapply(
+        
         \(spe, prop) {
+          
           # spe  <- x[[1]]
           # prop <- y[[1]]
+          
           m       <- z[[which(grepl(spe, names(z)))]]
           current <- table(as.data.frame(m))[2] |> as.numeric()
-          protect <- ceiling(table(as.data.frame(m))[2]*prop) |> as.numeric()
+          protect <- ceiling(table(as.data.frame(m))[2] * prop) |> as.numeric()
           tibble(binomial = spe, current, prop, protect)
+          
         },
         x,
         y
       )
+      
       do.call(rbind, target_tb)
+      
     }
+    
   },
   target, 
   target_prop, 
@@ -47,9 +57,10 @@ target_tb <- Mapply(
 target_cell <- Sapply(
   target_tb, 
   \(x) {
-    l <- as.list(x$protect)
-    names(l) <- x$binomial
+    l           <- as.list(x$protect)
+    names(l)    <- x$binomial
     l[is.na(l)] <- 0
+    
     return(l)
   }
 )
@@ -101,7 +112,8 @@ ZON <- switch(
 # 3. Génération des fichiers pour Marxan ----
 # Génération des fichiers pour faire fonctionner Marxan
 # Fichiers d'entrées et de sorties de données pour Marxan
-makeMyDir(here("data", "derived-data", "marxan"))
+pmarx <- here("data", "derived-data", past_(Sys.Date(), "marxan"))
+makeMyDir(pmarx)
 
 marxan_file_logs <- Sapply(
   names(sp_datum),
@@ -133,6 +145,7 @@ marxan_file_names <- sapply(
       paste("zone", ifelse(is.na(ZPR), "zee", "amp"), sep = "-"),
       paste("cost", ncosts, sep = "-"),
       paste("targ", TGT, sep = "-"),
+      paste("prop", paste(pour_forts_enjeux, 100, sep = "p"), sep = "-"),
       paste("reps", as.integer(nreps_total), sep = "-"),
       paste("proj", prj, sep = "-"),
       sep = "_"
@@ -143,11 +156,13 @@ marxan_file_names <- sapply(
 fichiers_sorties <- Sapply(
   names(marxan_file_names),
   \(ntax) {
-    # ntax <- "sessiles"
+    
+    # ntax <- "mobiles"
+    
     f <- marxan_file_names[[ntax]]
     
     # Création du dossier correspondant à la façade
-    path_fac <- here("data", "derived-data", "marxan", FAC)
+    path_fac <- here(pmarx, FAC)
     makeMyDir(path_fac)
     
     # Création du dossier correspondant aux paramètres
@@ -178,8 +193,8 @@ fichiers_sorties <- Sapply(
     file.copy(
       from = list.files(
         here("analyses", "Marxan"),
-        # pattern = "Marxan_x64$", # Sous Linux
-        pattern = "Marxan_x64.exe", # Sous Windows
+        pattern = "Marxan_x64$", # Sous Linux
+        # pattern = "Marxan_x64.exe", # Sous Windows
         full.names = T
       ),
       to   = path
@@ -203,21 +218,28 @@ fichiers_sorties <- Sapply(
   }
 )
 
-# applications
+# Application ----
+##################
+
+# /!\ Problème dans l'attribution du nombre de cellules à conserver avec les 
+# noms des espèces : les vecteurs ne sont pas nécessairement rangés dans le 
+# même ordre...
+
+
 Mapply(
   \(species, dataset, speciesRichness, tgt, tgt_cell, tgt_tb, path) {
     
-    # species <- sp_names[[ENJ]]
-    # dataset <- sp_datum[[ENJ]]
+    # species         <- sp_names[[ENJ]]
+    # dataset         <- sp_datum[[ENJ]]
     # speciesRichness <- he[[ENJ]]
-    # path <- fichiers_sorties[[ENJ]]
-    # tgt      <- target[[ENJ]]
-    # tgt_cell <- target_cell[[ENJ]]
-    # tgt_tb   <- target_tb[[ENJ]]
+    # path            <- fichiers_sorties[[ENJ]]
+    # tgt             <- target[[ENJ]]
+    # tgt_cell        <- target_cell[[ENJ]]
+    # tgt_tb          <- target_tb[[ENJ]]
     
     # Projection identiques
     bool    <- crs(dataset) != crs(speciesRichness)
-    dataset <- if (bool) project(dataset, crs(speciesRichness)) else dataset
+    dataset <- if (bool) project(dataset, rp) else dataset
     
     # Fichiers de sauvegarde
     path_inout <- list(
@@ -264,15 +286,16 @@ Mapply(
     
     # exécution marxan
     setwd(path)
-    # system(command = here(path, "Marxan_x64")) # Sous Linux
-    system(command = here(path, "Marxan_x64.exe")) # Sous Windows
+    system(command = here(path, "Marxan_x64")) # Sous Linux
+    # system(command = here(path, "Marxan_x64.exe")) # Sous Windows
     
     # traitement fichier de sortie marxan
     rout <- outputMarxanFiles(
-      spatial_raster = speciesRichness, 
-      path_inout     = path_inout,
-      path_dout      = path_dout, 
-      ENJ            = ENJ
+      spatial_raster    = speciesRichness, 
+      path_inout        = path_inout,
+      path_dout         = path_dout, 
+      prop_forts_enjeux = pour_forts_enjeux / 100, 
+      ENJ               = ENJ
     )
     
   },

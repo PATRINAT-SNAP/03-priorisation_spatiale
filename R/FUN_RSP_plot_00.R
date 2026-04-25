@@ -1,11 +1,11 @@
 RSP_plot_00 <- function(datum) {
   
-  TRNS_plot() + 
+  TRNS_plot(datum = datum) + 
     
     # Nombre d'enjeux par mailles
     #############################
   
-  geom_stars(data  = datum, na.rm = F) +
+  geom_stars(data  = datum, na.rm = F, col = NA) +
     scale_fill_viridis_d(
       option    = optn_viridis, 
       direction = -1,
@@ -46,7 +46,7 @@ RSP_plot_00 <- function(datum) {
     #################
   
   geom_sf(
-    data = zm_prj[[prj]], # zee[[FAC]] avant
+    data = em_prj[[prj]], # zee[[FAC]] avant
     fill = NA,
     aes(col = factor(FID)),
     lwd = 0.2
@@ -66,8 +66,8 @@ RSP_plot_00 <- function(datum) {
             size   = font_size
           )
         ),
-        order = 3,
-        override.aes = element_rect(fill = "white", color = "black")
+        order = 3
+        # override.aes = element_rect(fill = "white", color = "black")
       )
     ) +
     

@@ -1,4 +1,4 @@
-ce <- Sapply(ce, \(x) {names(x) <- gsub("_3nm", "", names(x)); x})
+# ce <- Sapply(ce, \(x) {names(x) <- gsub("_3nm", "", names(x)); x})
 
 hotspots_cat <- Sapply(
   ce, 
@@ -58,7 +58,8 @@ hotspots <- Mapply(c, HF0, HF1)
 hotspots <- Sapply(
   hotspots,
   \(x) {
-    names(x) <- c("Habitats", "Mobiles", "Sessiles", "Tous\nenjeux")
+    # names(x) <- c("Habitats", "Mobiles", "Sessiles", "Tous\nenjeux")
+    names(x) <- c("Habitats", "Mobiles", "Tous\nenjeux")
     x
   }
 )
