@@ -1,11 +1,11 @@
 # Agrégation résultats priorisation spatiale ----
 #################################################
 
-DMARX <- "2026-04-07_marxan"
+DMARX <- "2026-05-05_marxan"
 
 Sapply(
-  # c("ATL", "MED"),
-  c("ATL"),
+  c("ATL", "MED"),
+  # c("ATL"),
   \(FAC) {
     
     # FAC <- "ATL"
@@ -128,71 +128,19 @@ Sapply(
         # plot_int <- COOC_plot_3(datum, zpf_filtered)
         plot_int <- COOC_plot_3(datum)
         plot_zpf <- plot_int + 
-          
-          # ZPF Étudiées ----
-        geom_sf(
-          data = zpf[[FAC]]$ETUDE, 
-          col  = "black", 
-          fill = NA, 
-          size = 1.1
-        ) +
-          new_scale_color() + 
+          new_scale_color() +
           geom_sf(
-            data    = zpf[[FAC]]$ETUDE, 
-            aes(col = "beige"), 
-            fill    = NA
+            data = zpf_diss[[FAC]],
+            aes(col = "darkgreen"),
+            fill = NA,
+            linewidth = .5
           ) +
           scale_color_manual(
-            values   = "beige", 
-            labels   = "Réseau de ZPF\nÉtudiées", 
-            guide    = guide_legend(
-              title  = NULL,
-              theme  = theme(
-                legend.text = element_text(family = "Arial", size = 15)
-              ), 
-              order  = 5
-            )
-          ) + 
-          # ZPF Horizon UNOC ----
-        geom_sf(
-          data = zpf[[FAC]]$HORIZON, 
-          col  = "black", 
-          fill = NA, 
-          size = 1.1
-        ) +
-          new_scale_color() + 
-          geom_sf(
-            data    = zpf[[FAC]]$HORIZON, 
-            aes(col = "lightgreen"), 
-            fill    = NA
-          ) +
-          scale_color_manual(
-            values   = "lightgreen", 
-            labels   = "Réseau de ZPF\nUNOC 2026", 
-            guide    = guide_legend(
-              title  = NULL,
-              theme  = theme(
-                legend.text = element_text(family = "Arial", size = 15)
-              ), 
-              order  = 6
-            )
-          ) +
-          # ZPF Reconnues ----
-        new_scale_color() + 
-          geom_sf(
-            data    = zpf[[FAC]]$RECONNUE, 
-            aes(col = "darkgreen"), 
-            fill    = NA
-          ) +
-          scale_color_manual(
-            values   = "darkgreen", 
-            labels   = "Réseau de ZPF\nExistantes", 
-            guide    = guide_legend(
-              title  = NULL,
-              theme  = theme(
-                legend.text = element_text(family = "Arial", size = 15)
-              ), 
-              order  = 7
+            values = "darkgreen",
+            labels = "Réseau des ZPF",
+            guide  = guide_legend(
+              title = NULL,
+              theme(legend.text = element_text(family = "Arial", size = font_size))
             )
           )
         

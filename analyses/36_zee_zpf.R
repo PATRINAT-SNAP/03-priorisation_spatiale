@@ -1,6 +1,9 @@
 # FAC <- "ATL"
 FAC <- "MED"
 
+prj <- "wgs84"
+# prj <- "lam93"
+
 source(here("analyses", "11_import_visualisation.R"))
 
 zpf[[FAC]]$RECONNUE <- zpf[[FAC]]$RECONNUE |> st_set_crs(3857)
@@ -16,22 +19,24 @@ pz <- ggplot() +
   ) + 
   scale_color_manual(
     values = "orange", 
-    labels = "ZPF en étude", 
+    labels = "Périmètre d'étude pour le développement\nde la protection forte conformément\nà la décision du 17 octobre 2024", 
     guide  = guide_legend(
       title = NULL,
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 4
     )
   ) +
   scale_fill_manual(
     values = "darkorange", 
-    labels = "ZPF en étude", 
+    labels = "Périmètre d'étude pour le développement\nde la protection forte conformément\nà la décision du 17 octobre 2024", 
     guide  = guide_legend(
       title = NULL, 
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 4
     )
   ) +
   
@@ -46,22 +51,24 @@ pz <- ggplot() +
   ) + 
   scale_color_manual(
     values = "lightblue", 
-    labels = "ZPF Horizon\nUNOC 2026", 
+    labels = "Zones proposées pour reconnaissance\nen protection forte avant fin 2026\nconformément aux annonces faites à l'UNOC\nle 9 juin 2025", 
     guide  = guide_legend(
       title = NULL,
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 5
     )
   ) +
   scale_fill_manual(
     values = "blue", 
-    labels = "ZPF Horizon\nUNOC 2026", 
+    labels = "Zones proposées pour reconnaissance\nen protection forte avant fin 2026\nconformément aux annonces faites à l'UNOC\nle 9 juin 2025", 
     guide  = guide_legend(
       title = NULL, 
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 5
     )
   ) +
   
@@ -76,22 +83,24 @@ pz <- ggplot() +
   ) + 
   scale_color_manual(
     values = "darkgreen", 
-    labels = "ZPF Reconnues", 
+    labels = "Zones en cours de reconnaissance\nou reconnues en protection forte", 
     guide  = guide_legend(
       title = NULL,
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 3
     )
   ) +
   scale_fill_manual(
     values = "lightgreen", 
-    labels = "ZPF Reconnues", 
+    labels = "Zones en cours de reconnaissance\nou reconnues en protection forte",
     guide  = guide_legend(
       title = NULL, 
       theme = theme(
         text = element_text(family = "Arial", size = font_size)
-      )
+      ), 
+      order = 3
     )
   ) +
   
@@ -126,7 +135,7 @@ geom_sf(
           size   = font_size
         )
       ),
-      order = 3
+      order = 1
       # override.aes = element_rect(fill = "white", color = "black")
     )
   ) +
@@ -163,7 +172,7 @@ new_scale_color() +
           size   = font_size
         )
       ),
-      order = 4
+      order = 2
     )
   ) +
   
@@ -217,7 +226,7 @@ theme(
     )
   )
 
-dd <- Sys.Date()
+dd <- Sys.Date() |> as.character()
 file_name <- here("figures", tfn(dd, "zee", "zpf", tolower(FAC), ext = "png"))
 
 ggexport(

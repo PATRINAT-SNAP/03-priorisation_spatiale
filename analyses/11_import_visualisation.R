@@ -79,3 +79,18 @@ font_size_leg_2 <- 13
 # zpf_dissolved <- Sapply(zpf, summarise)
 
 zpf <- readRDS(here("data", "raw-data", "shp", "34_zpf_unoc_dissolved.rds"))
+zpf_diss <- Sapply(
+  zpf, 
+  \(x) {
+    x_prj <- lapply(x, st_transform, ifelse(prj == "wgs84", 4326, 2154))
+    x_prj <- lapply(
+      x_prj, \(y) {
+        z <- select(y, ncol(y))
+        st_geometry(z) <- "geometry"
+        return(z)
+      }
+    )
+    do.call(rbind, x_prj) |> summarise()
+  }
+)
+

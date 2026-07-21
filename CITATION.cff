@@ -1,0 +1,23 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: 03-priorisation_spatiale
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Grégoire
+    family-names: MANIEL
+    email: gregoire.maniel@protonmail.com
+    orcid: 'https://orcid.org/0009-0002-8480-7874'
+repository-code: >-
+  https://gitlab.com/mnh3/2025_snap/01-enjeux_ecologiques_megafaune/-/tree/adb9b0905bfca30c594d18eb6fc07cc6ceadea58/
+abstract: >-
+  Entrepôt des codes R nécessaires à l'établissement d'une stratégie de priorisation spatiale basée sur des enjeux écologiques (mégafaune et habitats) dans la zone économique exclusive de France
+  hexagonale et Corse. Les codes entroposés supportent le
+  rapport "Diversité des enjeux écologiques marins en France
+  hexagonale et Corse : spatialisation et contribution à la
+  stratégie nationale pour les aires protégées en mer", de
+  Bettignies et al., 2026. 

@@ -1,3 +1,4 @@
+numero <- "09"
 # ce <- Sapply(ce, \(x) {names(x) <- gsub("_3nm", "", names(x)); x})
 
 hotspots_cat <- Sapply(
@@ -23,6 +24,62 @@ hotspots_enj <- Sapply(
     names(out2) <- names(out)
     return(out2)
   })
+
+# Sauvegarde rasters des hotspots
+gDate <- Sys.Date() |> as.character()
+phot <- here(
+  "data", "raw-data", past_(gDate, numero, "rasters", "hotspots", "enjeux")
+)
+makeMyDir(phot)
+
+phot_4326 <- here(phot, "wgs84")
+makeMyDir(phot_4326)
+
+phot_2154 <- here(phot, "lam93")
+makeMyDir(phot_2154)
+
+Sapply(
+  names(hotspots_enj), 
+  \(FAC) {
+    
+    pfac <- here(phot_4326, FAC)
+    makeMyDir(pfac)
+    
+    Sapply(
+      names(hotspots_enj[[FAC]]), 
+      \(ENJ) {
+        
+        file_name <- tfn(tolower(FAC), "hotspots", ENJ, "4326", ext = "tif")
+        file_name <- here(pfac, file_name)
+        writeRaster(hotspots_enj[[FAC]][[ENJ]], filename = file_name)
+        
+      }
+    )
+    
+  }
+)
+
+Sapply(
+  names(hotspots_enj), 
+  \(FAC) {
+    
+    pfac <- here(phot_2154, FAC)
+    makeMyDir(pfac)
+    
+    Sapply(
+      names(hotspots_enj[[FAC]]), 
+      \(ENJ) {
+        
+        file_name <- tfn(tolower(FAC), "hotspots", ENJ, "2154", ext = "tif")
+        file_name <- here(pfac, file_name)
+        sr_2154   <- hotspots_enj[[FAC]][[ENJ]] |> project("epsg:2154")
+        writeRaster(sr_2154, filename = file_name)
+        
+      }
+    )
+    
+  }
+)
 
 hotspots_enj_pond <- Sapply(
   hotspots_enj, 
