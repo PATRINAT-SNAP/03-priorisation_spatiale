@@ -9,7 +9,7 @@ stages:
   - mirror
 
 mirror-to-github:
-  stage: mirror
+  stage: mirro
   script:
     # Add GitHub as a remote, embedding the token for authentication
     - git remote add github-mirror https://iGregMan:${GITHUB_TOKEN}@github.com/PATRINAT-SNAP/03-priorisation_spatiale.git
