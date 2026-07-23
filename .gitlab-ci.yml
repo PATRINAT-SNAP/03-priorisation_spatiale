@@ -2,7 +2,7 @@
 image: alpine/git:latest
 
 variables:
-  GIT_DEPTH: 0                     # Fetch all history and all refs
+  GIT_DEPTH: 0
   GITHUB_REPO: "https://github.com/PATRINAT-SNAP/03-priorisation_spatiale.git"
 
 stages:
@@ -10,13 +10,9 @@ stages:
 
 mirror-to-github:
   stage: mirror
+  before_script: []                # <--- This kills the injected command
   script:
-    # Add GitHub as a remote, embedding the token for authentication
     - git remote add github-mirror https://iGregMan:${GITHUB_TOKEN}@github.com/PATRINAT-SNAP/03-priorisation_spatiale.git
-
-    # Push every ref (branches, tags, etc.) exactly as they are in GitLab
     - git push --mirror github-mirror
-
   rules:
-    # Run on every push to any branch (and also tags, if triggered by a push)
     - if: $CI_PIPELINE_SOURCE == "push"
