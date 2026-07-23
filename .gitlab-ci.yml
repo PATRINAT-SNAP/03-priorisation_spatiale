@@ -1,0 +1,25 @@
+# .gitlab-ci.yml
+image: alpine/git:latest
+
+variables:
+  GIT_DEPTH: 0                     # Fetch all history and all refs
+  GITHUB_REPO: "https://github.com/PATRINAT-SNAP/03-priorisation_spatiale.git"
+
+stages:
+  - mirror
+
+mirror-to-github:
+  stage: mirror
+  script:
+    # Add GitHub as a remote, embedding the token for authentication
+    - git remote add github-mirror https://iGregMan:${GITHUB_TOKEN}@github.com/PATRINAT-SNAP/03-priorisation_spatiale.git
+
+    # Push every ref (branches, tags, etc.) exactly as they are in GitLab
+    - git push --mirror github-mirror
+
+  rules:
+    # Run on every push to any branch (and also tags, if triggered by a push)
+    - if: $CI_PIPELINE_SOURCE == "push"
+  tags:
+    # Use a runner with Git installed (alpine/git image already has it)
+    - docker
