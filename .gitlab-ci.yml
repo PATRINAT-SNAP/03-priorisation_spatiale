@@ -1,17 +1,21 @@
-# .gitlab-ci.yml
 image: alpine/git:latest
 
+before_script: []
+
 variables:
+  GIT_STRATEGY: none               # disable automatic cloning
   GIT_DEPTH: 0
-  GITHUB_REPO: "https://github.com/PATRINAT-SNAP/03-priorisation_spatiale.git"
 
 stages:
   - mirror
 
 mirror-to-github:
   stage: mirror
-  before_script: []                # <--- This kills the injected command
+  before_script: []
   script:
+    # Manually clone the GitLab repo into the current directory
+    - git clone --mirror https://gitlab-ci-token:${CI_JOB_TOKEN}@${CI_SERVER_HOST}/${CI_PROJECT_PATH}.git .
+    # Add GitHub remote and push
     - git remote add github-mirror https://iGregMan:${GITHUB_TOKEN}@github.com/PATRINAT-SNAP/03-priorisation_spatiale.git
     - git push --mirror github-mirror
   rules:
