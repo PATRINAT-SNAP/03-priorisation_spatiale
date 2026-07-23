@@ -20,6 +20,3 @@ mirror-to-github:
   rules:
     # Run on every push to any branch (and also tags, if triggered by a push)
     - if: $CI_PIPELINE_SOURCE == "push"
-  tags:
-    # Use a runner with Git installed (alpine/git image already has it)
-    - docker
